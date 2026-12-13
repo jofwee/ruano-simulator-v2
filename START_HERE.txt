@@ -1,0 +1,45 @@
+START HERE  (for whoever is running the heavy jobs on this computer)
+=====================================================================
+
+You do not need to code. You double-click files, wait, and send one folder back.
+Everything is in this folder. Do not rename or move files inside it.
+
+ONE-TIME SETUP (about 15 minutes)
+  1. Install Python 3.12: go to python.org, Downloads, "Python 3.12".
+     In the installer TICK the box "Add python.exe to PATH", then click Install Now.
+  2. Double-click  1-SETUP.bat   (needs internet, about 10 minutes).
+     If Windows says "Windows protected your PC": click "More info", then "Run anyway".
+  3. Double-click  2-CHECK.bat   and take a screenshot to send to the research team.
+     OK = ready.  later = the team has not given that yet (fine).  MISSING = needs fixing here.
+  4. In Settings > System > Power, set "Screen and sleep" to Never while the jobs run.
+     Also pause Windows updates for a week (Settings > Windows Update > Pause).
+  5. Plug the computer into power. Do not close the lid.
+
+NOTE: the FDS fire program is already inside this folder (in the folder named external, then fds). Copy the whole folder; do not leave it out.
+
+THE JOBS (do them in this order; each one can be stopped and started again, finished work is kept)
+  A.  3-RUN-FIRES.bat   Runs the FDS fires (fire simulator) from the .fds files in data\fds-input.
+                        If it says "No fire files found yet", the research team has not given them. Stop here.
+                        It can take many hours per fire. Keep the window open.
+  B.  3b-TRAIN-AI.bat   Trains the AI on the training fires. Many hours. Saves as it goes.
+  C.  4-RUN-STUDY.bat   Runs the 60 evacuation runs. 1 to 3 days. It chooses how many to run at once.
+                        If it lists something "missing", that comes from the research team. Send them the list.
+  D.  HOW-FAR-ARE-WE.bat  Shows "23 of 60 runs done, about 31 hours left" at any time.
+  E.  5-SHOW-RESULTS.bat  When the 60 are done: builds the results report and opens it.
+  F.  6-SHOW-REPLAYS.bat  Opens Egress, the replay app, in your browser (keep its black window open while you use it).
+                        It shows the replays in viewer\replays. To add a finished
+                        run to it, ask the research team (they use tools\publish_to_viewer.py).
+
+IF SOMETHING STOPS (power cut, restart, closed window)
+  Just double-click the same .bat file again. Finished runs are skipped.
+
+WHEN EVERYTHING IS DONE
+  Right-click the folder named "runs" > Send to > Compressed (zipped) folder.
+  Send that zip file back to the research team. That is all.
+
+WHAT THE RESEARCH TEAM MUST SUPPLY (you cannot make these)
+  - FDS fire files (.fds) in data\fds-input   (see FDS_CHECKLIST.md for what they must save)
+  - data\official-routes.json
+  - the adviser's approval of the safety limits (listed in placeholders.md)
+
+If a window shows red text you do not understand, take a screenshot and send it. Nothing here deletes your files.

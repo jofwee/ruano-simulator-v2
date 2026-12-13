@@ -1,0 +1,8 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "excluded_spaces": [
+    "F1-S03", "F1-S15", "F1-S22", "F1-S34", "F1-S35", "F1-S45",
+    "F2-S37", "F2-S38", "F4-S16", "F5-S14"
+  ],
+  "reason": "User approved excluding these spaces from occupancy after reviewing their Blender views and the doorway audit."
+}

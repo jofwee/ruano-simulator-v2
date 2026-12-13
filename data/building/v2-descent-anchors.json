@@ -1,0 +1,11 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "anchors": [
+    {
+      "staircase": "rear-middle",
+      "between_floors": [2, 3],
+      "anchor_xyz_m": [1.2, -5.4, 7.485],
+      "basis": "Verified against the upward landing patch at Z = 7.485 m in the 2nd Floor mesh. The patch ends at X = 1.795 m. The route enters on the upper-flight side of the landing before turning toward the lower flight."
+    }
+  ]
+}

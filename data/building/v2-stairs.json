@@ -1,0 +1,6988 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "staircases": [
+    {
+      "id": "front-negative-x",
+      "inspection_window_m": [
+        -46,
+        -37,
+        9,
+        20
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.4,
+            2.4
+          ],
+          "typical_step_rise_m": 0.1826,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 33.58,
+          "tread_candidates": [
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                12.752496094000001
+              ],
+              "elevation_m": 1.1826,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2429,
+                2430
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                13.027496094
+              ],
+              "elevation_m": 1.3652,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2425,
+                2426
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                13.302496093999999
+              ],
+              "elevation_m": 1.5478,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2421,
+                2422
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                13.577496094
+              ],
+              "elevation_m": 1.7304,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2417,
+                2418
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                13.852496094
+              ],
+              "elevation_m": 1.913,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2413,
+                2414
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                14.127496094000001
+              ],
+              "elevation_m": 2.0956,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2409,
+                2410
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                14.402496094
+              ],
+              "elevation_m": 2.2782,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2405,
+                2406
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                14.677496093999999
+              ],
+              "elevation_m": 2.4608,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2401,
+                2402
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                14.952496094
+              ],
+              "elevation_m": 2.6434,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2397,
+                2398
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                15.227496094
+              ],
+              "elevation_m": 2.826,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2393,
+                2394
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                15.502496094000001
+              ],
+              "elevation_m": 3.0086,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2389,
+                2390
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                15.777496094
+              ],
+              "elevation_m": 3.1912,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2385,
+                2386
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                16.052496094
+              ],
+              "elevation_m": 3.3738,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2381,
+                2382
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                16.327496094
+              ],
+              "elevation_m": 3.5564,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2377,
+                2378
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -40.8,
+                16.602496094
+              ],
+              "elevation_m": 3.739,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2373,
+                2374
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                16.602496094
+              ],
+              "elevation_m": 4.1042,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3022,
+                3023
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                16.327496094
+              ],
+              "elevation_m": 4.2868,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3018,
+                3019
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                16.052496094
+              ],
+              "elevation_m": 4.4694,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3014,
+                3015
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                15.777496094
+              ],
+              "elevation_m": 4.652,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3010,
+                3011
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                15.502496094000001
+              ],
+              "elevation_m": 4.8346,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3006,
+                3007
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                15.227496094
+              ],
+              "elevation_m": 5.0172,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                3002,
+                3003
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -43.2,
+                14.952496094
+              ],
+              "elevation_m": 5.1998,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2998,
+                2999
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.4,
+            2.4
+          ],
+          "typical_step_rise_m": 0.1745,
+          "typical_step_run_m": 0.2773,
+          "typical_pitch_deg": 32.18,
+          "tread_candidates": [
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                10.8436323245
+              ],
+              "elevation_m": 5.73955,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2779,
+                2780
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                11.1209052735
+              ],
+              "elevation_m": 5.914,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2783,
+                2784
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                11.3981782225
+              ],
+              "elevation_m": 6.08845,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2787,
+                2788
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                11.6754506835
+              ],
+              "elevation_m": 6.26291,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2791,
+                2792
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                11.9527231445
+              ],
+              "elevation_m": 6.43736,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2795,
+                2796
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                12.229996093499999
+              ],
+              "elevation_m": 6.61182,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2799,
+                2800
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                12.507269042499999
+              ],
+              "elevation_m": 6.78627,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2803,
+                2804
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                12.7845415035
+              ],
+              "elevation_m": 6.96073,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2807,
+                2808
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                13.0618139645
+              ],
+              "elevation_m": 7.13518,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2811,
+                2812
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                13.339086914
+              ],
+              "elevation_m": 7.30964,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                2815,
+                2816
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                15.668632324499999
+              ],
+              "elevation_m": 7.65864,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3055,
+                3056
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                15.9459052735
+              ],
+              "elevation_m": 7.83318,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3059,
+                3060
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                16.2231782225
+              ],
+              "elevation_m": 8.00773,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3063,
+                3064
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                16.500451171999998
+              ],
+              "elevation_m": 8.18227,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3067,
+                3068
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                16.777723633
+              ],
+              "elevation_m": 8.35682,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3071,
+                3072
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                17.0549960935
+              ],
+              "elevation_m": 8.53136,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3075,
+                3076
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                17.3322685545
+              ],
+              "elevation_m": 8.70591,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3079,
+                3080
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                17.6095410155
+              ],
+              "elevation_m": 8.88045,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3083,
+                3084
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -40.8,
+                17.886814453
+              ],
+              "elevation_m": 9.055,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                3087,
+                3088
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front-positive-x",
+      "inspection_window_m": [
+        37,
+        46,
+        9,
+        20
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.4,
+            2.4
+          ],
+          "typical_step_rise_m": 0.1826,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 33.58,
+          "tread_candidates": [
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                12.752503906000001
+              ],
+              "elevation_m": 1.1826,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2224,
+                2225
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                13.027503906
+              ],
+              "elevation_m": 1.3652,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2228,
+                2229
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                13.302503906
+              ],
+              "elevation_m": 1.5478,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2232,
+                2233
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                13.577503906
+              ],
+              "elevation_m": 1.7304,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2236,
+                2237
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                13.852503905999999
+              ],
+              "elevation_m": 1.913,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2240,
+                2241
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                14.127503906000001
+              ],
+              "elevation_m": 2.0956,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2244,
+                2245
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                14.402503906
+              ],
+              "elevation_m": 2.2782,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2248,
+                2249
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                14.677503906
+              ],
+              "elevation_m": 2.4608,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2252,
+                2253
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                14.952503906
+              ],
+              "elevation_m": 2.6434,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2256,
+                2257
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                15.227503905999999
+              ],
+              "elevation_m": 2.826,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2260,
+                2261
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                15.502503906000001
+              ],
+              "elevation_m": 3.0086,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2264,
+                2265
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                15.777503906
+              ],
+              "elevation_m": 3.1912,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2268,
+                2269
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                16.052503906000002
+              ],
+              "elevation_m": 3.3738,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2272,
+                2273
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                16.327503906
+              ],
+              "elevation_m": 3.5564,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2276,
+                2277
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                40.8,
+                16.602503906
+              ],
+              "elevation_m": 3.739,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2280,
+                2281
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                16.602503906
+              ],
+              "elevation_m": 4.1042,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2177,
+                2178
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                16.3275043945
+              ],
+              "elevation_m": 4.2694,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2173,
+                2174
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                16.052504883
+              ],
+              "elevation_m": 4.452,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2169,
+                2170
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                15.777504882999999
+              ],
+              "elevation_m": 4.6346,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2165,
+                2166
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                15.502504883
+              ],
+              "elevation_m": 4.8172,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2161,
+                2162
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                15.227504394499999
+              ],
+              "elevation_m": 4.9998,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2149,
+                2150
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                43.2,
+                14.952503906
+              ],
+              "elevation_m": 5.1824,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2153,
+                2154
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.4,
+            2.4
+          ],
+          "typical_step_rise_m": 0.1745,
+          "typical_step_run_m": 0.2773,
+          "typical_pitch_deg": 32.18,
+          "tread_candidates": [
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                10.8436401365
+              ],
+              "elevation_m": 5.73955,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                658,
+                659
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                11.120913086000002
+              ],
+              "elevation_m": 5.914,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                654,
+                655
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                11.3981860355
+              ],
+              "elevation_m": 6.08845,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                650,
+                651
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                11.6754584965
+              ],
+              "elevation_m": 6.26291,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                646,
+                647
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                11.952730957
+              ],
+              "elevation_m": 6.43736,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                642,
+                643
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                12.230003906
+              ],
+              "elevation_m": 6.61182,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                638,
+                639
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                12.507276855499999
+              ],
+              "elevation_m": 6.78627,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                634,
+                635
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                12.7845493165
+              ],
+              "elevation_m": 6.96073,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                630,
+                631
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                13.0618217775
+              ],
+              "elevation_m": 7.13518,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                626,
+                627
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                13.3390947265
+              ],
+              "elevation_m": 7.30964,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                622,
+                623
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                15.668640136499999
+              ],
+              "elevation_m": 7.65864,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                706,
+                707
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                15.945913086000001
+              ],
+              "elevation_m": 7.83318,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                670,
+                671
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                16.2231860355
+              ],
+              "elevation_m": 8.00773,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                674,
+                675
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                16.5004589845
+              ],
+              "elevation_m": 8.18227,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                678,
+                679
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                16.7777314455
+              ],
+              "elevation_m": 8.35682,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                682,
+                683
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                17.055003906499998
+              ],
+              "elevation_m": 8.53136,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                686,
+                687
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                17.332276367
+              ],
+              "elevation_m": 8.70591,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                690,
+                691
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                17.609548828
+              ],
+              "elevation_m": 8.88045,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                694,
+                695
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                40.8,
+                17.8868222655
+              ],
+              "elevation_m": 9.055,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.27727,
+              "run_axis": 1,
+              "triangle_indices": [
+                698,
+                699
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle-negative-x",
+      "inspection_window_m": [
+        -8,
+        -2,
+        2,
+        8
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.2,
+            2.4
+          ],
+          "typical_step_rise_m": 0.1756,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 32.56,
+          "tread_candidates": [
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                6.962499756
+              ],
+              "elevation_m": 1.17558,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2772,
+                2773
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                6.687499756
+              ],
+              "elevation_m": 1.35115,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2776,
+                2777
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                6.412499756
+              ],
+              "elevation_m": 1.52673,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2780,
+                2781
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                6.137499756
+              ],
+              "elevation_m": 1.70231,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2784,
+                2785
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                5.862499756
+              ],
+              "elevation_m": 1.87788,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2788,
+                2789
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                5.587499756
+              ],
+              "elevation_m": 2.05346,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1204,
+                1205
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                5.312499756
+              ],
+              "elevation_m": 2.22904,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1208,
+                1209
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                5.037499756
+              ],
+              "elevation_m": 2.40461,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1212,
+                1213
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                4.762499756
+              ],
+              "elevation_m": 2.58019,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1216,
+                1217
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.700000488,
+                4.487499756
+              ],
+              "elevation_m": 2.75577,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1220,
+                1221
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.7000003660000003,
+                4.212499756
+              ],
+              "elevation_m": 2.93135,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1224,
+                1225
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.7000003660000003,
+                3.937499634
+              ],
+              "elevation_m": 3.10692,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1228,
+                1229
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -3.7000003660000003,
+                3.662499634
+              ],
+              "elevation_m": 3.2825,
+              "mesh_width_m": 2.2,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1232,
+                1233
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                3.66249939
+              ],
+              "elevation_m": 3.63365,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2121,
+                2122
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                3.93749939
+              ],
+              "elevation_m": 3.80923,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2117,
+                2118
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                4.21249939
+              ],
+              "elevation_m": 3.98481,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2113,
+                2114
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                4.487499511999999
+              ],
+              "elevation_m": 4.16038,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2109,
+                2110
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                4.762499512
+              ],
+              "elevation_m": 4.33596,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2105,
+                2106
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                5.037499512
+              ],
+              "elevation_m": 4.51154,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2101,
+                2102
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                5.3124995120000005
+              ],
+              "elevation_m": 4.68712,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2097,
+                2098
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                5.587499512
+              ],
+              "elevation_m": 4.86269,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2093,
+                2094
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                5.862499511999999
+              ],
+              "elevation_m": 5.03827,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2125,
+                2126
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                -6.200000488000001,
+                6.137499512
+              ],
+              "elevation_m": 5.21385,
+              "mesh_width_m": 2.4,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                929,
+                930
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500007325,
+                6.412499512
+              ],
+              "elevation_m": 5.38942,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2045,
+                2046
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.16,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                6.412500244
+              ],
+              "elevation_m": 5.725,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1708,
+                1709
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                6.137500244
+              ],
+              "elevation_m": 5.885,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1704,
+                1705
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                5.862500244
+              ],
+              "elevation_m": 6.045,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1700,
+                1701
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                5.587500244
+              ],
+              "elevation_m": 6.205,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1696,
+                1697
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                5.312500244
+              ],
+              "elevation_m": 6.365,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1692,
+                1693
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                5.037500244
+              ],
+              "elevation_m": 6.525,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1688,
+                1689
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                4.762500244
+              ],
+              "elevation_m": 6.685,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1684,
+                1685
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.850000488,
+                4.487500244
+              ],
+              "elevation_m": 6.845,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1680,
+                1681
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.8500003659999997,
+                4.212500122
+              ],
+              "elevation_m": 7.005,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1676,
+                1677
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.8500003659999997,
+                3.937499878
+              ],
+              "elevation_m": 7.165,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1672,
+                1673
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -3.8500003659999997,
+                3.662499878
+              ],
+              "elevation_m": 7.325,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1668,
+                1669
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                3.662499634
+              ],
+              "elevation_m": 7.645,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1845,
+                1846
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                3.937499634
+              ],
+              "elevation_m": 7.805,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1841,
+                1842
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                4.212499756
+              ],
+              "elevation_m": 7.965,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1837,
+                1838
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                4.4875
+              ],
+              "elevation_m": 8.125,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1833,
+                1834
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                4.7625
+              ],
+              "elevation_m": 8.285,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1829,
+                1830
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                5.0375
+              ],
+              "elevation_m": 8.445,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1825,
+                1826
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                5.3125
+              ],
+              "elevation_m": 8.605,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1821,
+                1822
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                5.5875
+              ],
+              "elevation_m": 8.765,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1817,
+                1818
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                5.8625
+              ],
+              "elevation_m": 8.925,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1813,
+                1814
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                6.1375
+              ],
+              "elevation_m": 9.085,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1809,
+                1810
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                -6.2500004879999995,
+                6.4125
+              ],
+              "elevation_m": 9.245,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                895,
+                896
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle-positive-x",
+      "inspection_window_m": [
+        2,
+        8,
+        2,
+        8
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1756,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 32.56,
+          "tread_candidates": [
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.74999939,
+                6.962500244
+              ],
+              "elevation_m": 1.17558,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2078,
+                2079
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                6.687500244
+              ],
+              "elevation_m": 1.35115,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2074,
+                2075
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                6.412500244
+              ],
+              "elevation_m": 1.52673,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2070,
+                2071
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                6.137500244
+              ],
+              "elevation_m": 1.70231,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2066,
+                2067
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.862500244
+              ],
+              "elevation_m": 1.87788,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2062,
+                2063
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.587500244
+              ],
+              "elevation_m": 2.05346,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2036,
+                2037
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.312500244
+              ],
+              "elevation_m": 2.22904,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2030,
+                2031
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.037500244
+              ],
+              "elevation_m": 2.40461,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2038,
+                2039
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.762500244
+              ],
+              "elevation_m": 2.58019,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2042,
+                2043
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.487500244
+              ],
+              "elevation_m": 2.75577,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2046,
+                2047
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.212500366
+              ],
+              "elevation_m": 2.93135,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2050,
+                2051
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999634,
+                3.937500366
+              ],
+              "elevation_m": 3.10692,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2054,
+                2055
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.749999634,
+                3.6625003659999997
+              ],
+              "elevation_m": 3.2825,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2058,
+                2059
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                3.66250061
+              ],
+              "elevation_m": 3.63358,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                880,
+                881
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                3.93750061
+              ],
+              "elevation_m": 3.80915,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                876,
+                877
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                4.212500488
+              ],
+              "elevation_m": 3.98473,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                872,
+                873
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                4.487500488
+              ],
+              "elevation_m": 4.16031,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                868,
+                869
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                4.762500488000001
+              ],
+              "elevation_m": 4.33589,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                864,
+                865
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                5.037500488
+              ],
+              "elevation_m": 4.51146,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                860,
+                861
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                5.3125004879999995
+              ],
+              "elevation_m": 4.68704,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2836,
+                2837
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                5.587500488
+              ],
+              "elevation_m": 4.86262,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2832,
+                2833
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                5.862500488
+              ],
+              "elevation_m": 5.03819,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2828,
+                2829
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                6.2499995120000005,
+                6.137500488000001
+              ],
+              "elevation_m": 5.21377,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2824,
+                2825
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                6.412500488
+              ],
+              "elevation_m": 5.38935,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2041,
+                2042
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.29998,
+            2.5
+          ],
+          "typical_step_rise_m": 0.16,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                6.4125007325
+              ],
+              "elevation_m": 5.725,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1753,
+                1754
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                6.1375007325
+              ],
+              "elevation_m": 5.885,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1757,
+                1758
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.8625007325
+              ],
+              "elevation_m": 6.045,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1761,
+                1762
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.5875007325
+              ],
+              "elevation_m": 6.205,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1765,
+                1766
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.3125007325
+              ],
+              "elevation_m": 6.365,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1769,
+                1770
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                5.0375007325
+              ],
+              "elevation_m": 6.525,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1773,
+                1774
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.7625007325
+              ],
+              "elevation_m": 6.685,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1777,
+                1778
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.4875007325
+              ],
+              "elevation_m": 6.845,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1781,
+                1782
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999512,
+                4.2125007325
+              ],
+              "elevation_m": 7.005,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1785,
+                1786
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999634,
+                3.93750061
+              ],
+              "elevation_m": 7.165,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1789,
+                1790
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.749999634,
+                3.66250061
+              ],
+              "elevation_m": 7.325,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1547,
+                1548
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                3.6625008545
+              ],
+              "elevation_m": 7.645,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1501,
+                1502
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                3.9375008545
+              ],
+              "elevation_m": 7.805,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1540,
+                1541
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                4.2125008545
+              ],
+              "elevation_m": 7.965,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1536,
+                1537
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                4.487500977
+              ],
+              "elevation_m": 8.125,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1532,
+                1533
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                4.762500977
+              ],
+              "elevation_m": 8.285,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1528,
+                1529
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                5.0375009770000005
+              ],
+              "elevation_m": 8.445,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1524,
+                1525
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                5.312500977
+              ],
+              "elevation_m": 8.605,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1520,
+                1521
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                5.5875009769999995
+              ],
+              "elevation_m": 8.765,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1516,
+                1517
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                5.862500977
+              ],
+              "elevation_m": 8.925,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1512,
+                1513
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                6.149999512,
+                6.137500977
+              ],
+              "elevation_m": 9.085,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                1508,
+                1509
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                6.2500090335,
+                6.4125009770000005
+              ],
+              "elevation_m": 9.245,
+              "mesh_width_m": 2.29998,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                961,
+                962
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rear-middle",
+      "inspection_window_m": [
+        0,
+        7,
+        -9,
+        -3
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            1.55,
+            1.55
+          ],
+          "typical_step_rise_m": 0.1731,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 32.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                5.782500488,
+                -6.7499995120000005
+              ],
+              "elevation_m": 1.17308,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2621,
+                2622
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                5.507500488,
+                -6.7499995120000005
+              ],
+              "elevation_m": 1.34615,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2617,
+                2618
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                5.2325004879999995,
+                -6.7499995120000005
+              ],
+              "elevation_m": 1.51923,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2613,
+                2614
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                4.957500488,
+                -6.7499995120000005
+              ],
+              "elevation_m": 1.69231,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2609,
+                2610
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                4.6825004880000005,
+                -6.7499995120000005
+              ],
+              "elevation_m": 1.86538,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2605,
+                2606
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                4.407500488,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.03846,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2601,
+                2602
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                4.132500488,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.21154,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2597,
+                2598
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.8575006099999998,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.38462,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2593,
+                2594
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.58250061,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.55769,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2649,
+                2650
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.30750061,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.73077,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2645,
+                2646
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.03250061,
+                -6.7499995120000005
+              ],
+              "elevation_m": 2.90385,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2641,
+                2642
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.75750061,
+                -6.749999756
+              ],
+              "elevation_m": 3.07692,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2637,
+                2638
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.4825006099999998,
+                -6.75
+              ],
+              "elevation_m": 3.25,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2633,
+                2634
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.20750061,
+                -6.75
+              ],
+              "elevation_m": 3.42308,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2629,
+                2630
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                1.93250061,
+                -6.75
+              ],
+              "elevation_m": 3.59615,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2625,
+                2626
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                1.932500427,
+                -5.0
+              ],
+              "elevation_m": 3.94231,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2023,
+                2024
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.207500488,
+                -5.0
+              ],
+              "elevation_m": 4.11538,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2019,
+                2020
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.4825004880000003,
+                -5.0
+              ],
+              "elevation_m": 4.28846,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2015,
+                2016
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                2.757500488,
+                -4.999999756
+              ],
+              "elevation_m": 4.46154,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2011,
+                2012
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.032500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 4.63462,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2684,
+                2685
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.3075004879999996,
+                -4.9999995120000005
+              ],
+              "elevation_m": 4.80769,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2688,
+                2689
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.582500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 4.98077,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2692,
+                2693
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                3.8575004880000003,
+                -4.9999995120000005
+              ],
+              "elevation_m": 5.15385,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2696,
+                2697
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                4.132500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 5.32692,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                2700,
+                2701
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            1.55,
+            1.75
+          ],
+          "typical_step_rise_m": 0.16,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                4.6825004880000005,
+                -6.649999512
+              ],
+              "elevation_m": 5.725,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1633,
+                1634
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                4.407500488,
+                -6.649999512
+              ],
+              "elevation_m": 5.885,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1629,
+                1630
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                4.132500488,
+                -6.649999512
+              ],
+              "elevation_m": 6.045,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1625,
+                1626
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.8575006099999998,
+                -6.649999512
+              ],
+              "elevation_m": 6.205,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1621,
+                1622
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.58250061,
+                -6.649999512
+              ],
+              "elevation_m": 6.365,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1617,
+                1618
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.30750061,
+                -6.649999512
+              ],
+              "elevation_m": 6.525,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1613,
+                1614
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.03250061,
+                -6.649999512
+              ],
+              "elevation_m": 6.685,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1609,
+                1610
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.75750061,
+                -6.649999756
+              ],
+              "elevation_m": 6.845,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1605,
+                1606
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.4825006099999998,
+                -6.65
+              ],
+              "elevation_m": 7.005,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1601,
+                1602
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.20750061,
+                -6.65
+              ],
+              "elevation_m": 7.165,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1597,
+                1598
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                1.93250061,
+                -6.65
+              ],
+              "elevation_m": 7.325,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1593,
+                1594
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                1.932500427,
+                -5.0
+              ],
+              "elevation_m": 7.645,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1644,
+                1645
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.207500488,
+                -5.0
+              ],
+              "elevation_m": 7.805,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1421,
+                1422
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.4825004880000003,
+                -5.0
+              ],
+              "elevation_m": 7.965,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1417,
+                1418
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                2.757500488,
+                -4.999999756
+              ],
+              "elevation_m": 8.125,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1413,
+                1414
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.032500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 8.285,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1409,
+                1410
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.3075004879999996,
+                -4.9999995120000005
+              ],
+              "elevation_m": 8.445,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1405,
+                1406
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.582500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 8.605,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1401,
+                1402
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                3.8575004880000003,
+                -4.9999995120000005
+              ],
+              "elevation_m": 8.765,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1648,
+                1649
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                4.132500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 8.925,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1652,
+                1653
+              ]
+            },
+            {
+              "mesh_object": "2nd Floor",
+              "center_xy_m": [
+                4.407500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 9.085,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1656,
+                1657
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.672500488000001,
+                -4.899999512
+              ],
+              "elevation_m": 9.245,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.255,
+              "run_axis": 0,
+              "triangle_indices": [
+                1851,
+                1852
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            3,
+            4
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            1.55,
+            1.75
+          ],
+          "typical_step_rise_m": 0.1476,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 28.22,
+          "tread_candidates": [
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.662500488,
+                -6.649999512
+              ],
+              "elevation_m": 9.54758,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1039,
+                1040
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.387500488000001,
+                -6.649999512
+              ],
+              "elevation_m": 9.69517,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1035,
+                1036
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.112500488,
+                -6.649999512
+              ],
+              "elevation_m": 9.84275,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1031,
+                1032
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.83750061,
+                -6.649999512
+              ],
+              "elevation_m": 9.99033,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1027,
+                1028
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.56250061,
+                -6.649999512
+              ],
+              "elevation_m": 10.13792,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1023,
+                1024
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.28750061,
+                -6.649999512
+              ],
+              "elevation_m": 10.2855,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1019,
+                1020
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.01250061,
+                -6.649999512
+              ],
+              "elevation_m": 10.43308,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1015,
+                1016
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.73750061,
+                -6.649999756
+              ],
+              "elevation_m": 10.58066,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1011,
+                1012
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.46250061,
+                -6.65
+              ],
+              "elevation_m": 10.72825,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1007,
+                1008
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.18750061,
+                -6.65
+              ],
+              "elevation_m": 10.87583,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1003,
+                1004
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                1.91250061,
+                -6.65
+              ],
+              "elevation_m": 11.02341,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                999,
+                1000
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                1.912500427,
+                -5.0
+              ],
+              "elevation_m": 11.31858,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1834,
+                1835
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.187500488,
+                -5.0
+              ],
+              "elevation_m": 11.46616,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1838,
+                1839
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.462500488,
+                -5.0
+              ],
+              "elevation_m": 11.61375,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1043,
+                1044
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                2.7375004880000002,
+                -4.999999756
+              ],
+              "elevation_m": 11.76133,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1047,
+                1048
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.0125004879999997,
+                -4.9999995120000005
+              ],
+              "elevation_m": 11.90891,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1051,
+                1052
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.287500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.05649,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1055,
+                1056
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.562500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.20408,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1059,
+                1060
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                3.837500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.35166,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1063,
+                1064
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.112500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.49924,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1067,
+                1068
+              ]
+            },
+            {
+              "mesh_object": "3rd floor",
+              "center_xy_m": [
+                4.387500488000001,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.64683,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1071,
+                1072
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                4.662500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 12.79441,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                1053,
+                1054
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            4,
+            5
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            1.55,
+            1.75
+          ],
+          "typical_step_rise_m": 0.1641,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.83,
+          "tread_candidates": [
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                4.407500488,
+                -6.649999512
+              ],
+              "elevation_m": 13.11114,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                207,
+                208
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                4.132500488,
+                -6.649999512
+              ],
+              "elevation_m": 13.27527,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                203,
+                204
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.8575006099999998,
+                -6.649999512
+              ],
+              "elevation_m": 13.43941,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                199,
+                200
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.58250061,
+                -6.649999512
+              ],
+              "elevation_m": 13.60355,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                195,
+                196
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.30750061,
+                -6.649999512
+              ],
+              "elevation_m": 13.76768,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                191,
+                192
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.03250061,
+                -6.649999512
+              ],
+              "elevation_m": 13.93182,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                187,
+                188
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.75750061,
+                -6.649999756
+              ],
+              "elevation_m": 14.09595,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                183,
+                184
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.4825006099999998,
+                -6.65
+              ],
+              "elevation_m": 14.26009,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                178,
+                179,
+                180
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.20750061,
+                -6.65
+              ],
+              "elevation_m": 14.42423,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                174,
+                175
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                1.93250061,
+                -6.65
+              ],
+              "elevation_m": 14.58836,
+              "mesh_width_m": 1.75,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                169,
+                170
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                1.932500427,
+                -5.0
+              ],
+              "elevation_m": 14.91663,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                240,
+                241
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.207500488,
+                -5.0
+              ],
+              "elevation_m": 15.08077,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                244,
+                245
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.4825004880000003,
+                -5.0
+              ],
+              "elevation_m": 15.24491,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                248,
+                249
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                2.757500488,
+                -4.999999756
+              ],
+              "elevation_m": 15.40904,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                255,
+                256
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.032500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 15.57318,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                259,
+                260
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.3075004879999996,
+                -4.9999995120000005
+              ],
+              "elevation_m": 15.73731,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                263,
+                264
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.582500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 15.90145,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                222,
+                223
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                3.8575004880000003,
+                -4.9999995120000005
+              ],
+              "elevation_m": 16.06559,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                226,
+                227
+              ]
+            },
+            {
+              "mesh_object": "4th floor",
+              "center_xy_m": [
+                4.132500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 16.22972,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                289,
+                290
+              ]
+            },
+            {
+              "mesh_object": "5th floor",
+              "center_xy_m": [
+                4.407500488,
+                -4.9999995120000005
+              ],
+              "elevation_m": 16.39386,
+              "mesh_width_m": 1.55,
+              "depth_m": 0.275,
+              "run_axis": 0,
+              "triangle_indices": [
+                671,
+                672
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rear-negative-x",
+      "inspection_window_m": [
+        -46,
+        -37,
+        -22,
+        -13
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1756,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 32.56,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -15.127503906000001
+              ],
+              "elevation_m": 1.17558,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                259,
+                260
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -15.402503906
+              ],
+              "elevation_m": 1.35115,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                263,
+                264
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -15.677503906
+              ],
+              "elevation_m": 1.52673,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                267,
+                268
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -15.952503906
+              ],
+              "elevation_m": 1.70231,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                271,
+                272
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.227503906
+              ],
+              "elevation_m": 1.87788,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                275,
+                276
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.502503906
+              ],
+              "elevation_m": 2.05346,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                279,
+                280
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.777503906
+              ],
+              "elevation_m": 2.22904,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                283,
+                284
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.052503906
+              ],
+              "elevation_m": 2.40461,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                287,
+                288
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.327503906
+              ],
+              "elevation_m": 2.58019,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                291,
+                292
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.602503906
+              ],
+              "elevation_m": 2.75577,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                295,
+                296
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.877503906
+              ],
+              "elevation_m": 2.93135,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                299,
+                300
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.152503906
+              ],
+              "elevation_m": 3.10692,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                303,
+                304
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.427503906
+              ],
+              "elevation_m": 3.2825,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                307,
+                308
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.702503906
+              ],
+              "elevation_m": 3.45808,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                311,
+                312
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.977503906
+              ],
+              "elevation_m": 3.63365,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                316,
+                317
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.977503906
+              ],
+              "elevation_m": 3.98481,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                474,
+                475
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.702503906
+              ],
+              "elevation_m": 4.16038,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                478,
+                479
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.427503906
+              ],
+              "elevation_m": 4.33596,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                482,
+                483
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.152503906
+              ],
+              "elevation_m": 4.51154,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                486,
+                487
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.877503906
+              ],
+              "elevation_m": 4.68712,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                490,
+                491
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.602503906
+              ],
+              "elevation_m": 4.86269,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                494,
+                495
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.327503906
+              ],
+              "elevation_m": 5.03827,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                498,
+                499
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.052503906
+              ],
+              "elevation_m": 5.21385,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                502,
+                503
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.777503906
+              ],
+              "elevation_m": 5.38942,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                506,
+                507
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.16,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.227503906
+              ],
+              "elevation_m": 5.725,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                436,
+                437
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.502503906
+              ],
+              "elevation_m": 5.885,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                432,
+                433
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.777503906
+              ],
+              "elevation_m": 6.045,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                428,
+                429
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.052503906
+              ],
+              "elevation_m": 6.205,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                424,
+                425
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.327503906
+              ],
+              "elevation_m": 6.365,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                420,
+                421
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.602503906
+              ],
+              "elevation_m": 6.525,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                416,
+                417
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.877503906
+              ],
+              "elevation_m": 6.685,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                412,
+                413
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.152503906
+              ],
+              "elevation_m": 6.845,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                408,
+                409
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.427503906
+              ],
+              "elevation_m": 7.005,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                404,
+                405
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.702503906
+              ],
+              "elevation_m": 7.165,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                400,
+                401
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.977503906
+              ],
+              "elevation_m": 7.325,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                395,
+                396
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.977503906
+              ],
+              "elevation_m": 7.645,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                175,
+                176
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.702503906
+              ],
+              "elevation_m": 7.805,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                179,
+                180
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.427503906
+              ],
+              "elevation_m": 7.965,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                183,
+                184
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.152503906
+              ],
+              "elevation_m": 8.125,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                187,
+                188
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.877503906
+              ],
+              "elevation_m": 8.285,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                191,
+                192
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.602503906
+              ],
+              "elevation_m": 8.445,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                195,
+                196
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.327503906
+              ],
+              "elevation_m": 8.605,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                199,
+                200
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.052503906
+              ],
+              "elevation_m": 8.765,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                203,
+                204
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.777503906
+              ],
+              "elevation_m": 8.925,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                207,
+                208
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.502503906
+              ],
+              "elevation_m": 9.085,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                211,
+                212
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.227503906
+              ],
+              "elevation_m": 9.245,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                216,
+                217
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            3,
+            4
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1476,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 28.22,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -15.952503906
+              ],
+              "elevation_m": 9.55258,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                140,
+                141
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.227503906
+              ],
+              "elevation_m": 9.70017,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                136,
+                137
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.502503906
+              ],
+              "elevation_m": 9.84775,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                132,
+                133
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.777503906
+              ],
+              "elevation_m": 9.99533,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                128,
+                129
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.052503906
+              ],
+              "elevation_m": 10.14292,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                124,
+                125
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.327503906
+              ],
+              "elevation_m": 10.2905,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                120,
+                121
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.602503906
+              ],
+              "elevation_m": 10.43808,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                116,
+                117
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.877503906
+              ],
+              "elevation_m": 10.58566,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                112,
+                113
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.152503906
+              ],
+              "elevation_m": 10.73325,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                108,
+                109
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.427503906
+              ],
+              "elevation_m": 10.88083,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                104,
+                105
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.702503906
+              ],
+              "elevation_m": 11.02841,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                99,
+                100
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.702503906
+              ],
+              "elevation_m": 11.32358,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                598,
+                599
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.427503906
+              ],
+              "elevation_m": 11.47116,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                602,
+                603
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.152503906
+              ],
+              "elevation_m": 11.61875,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                606,
+                607
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.877503906
+              ],
+              "elevation_m": 11.76633,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                610,
+                611
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.602503906
+              ],
+              "elevation_m": 11.91391,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                614,
+                615
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.327503906
+              ],
+              "elevation_m": 12.06149,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                618,
+                619
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.052503906
+              ],
+              "elevation_m": 12.20908,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                622,
+                623
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.777503906
+              ],
+              "elevation_m": 12.35666,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                626,
+                627
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.502503906
+              ],
+              "elevation_m": 12.50424,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                630,
+                631
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.227503906
+              ],
+              "elevation_m": 12.65183,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                634,
+                635
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -15.952503906
+              ],
+              "elevation_m": 12.79941,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                639,
+                640
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            4,
+            5
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1641,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.83,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.502503906
+              ],
+              "elevation_m": 13.11114,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                746,
+                747
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -16.777503906
+              ],
+              "elevation_m": 13.27527,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                742,
+                743
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.052503906
+              ],
+              "elevation_m": 13.43941,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                738,
+                739
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.327503906
+              ],
+              "elevation_m": 13.60354,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                734,
+                735
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.602503906
+              ],
+              "elevation_m": 13.76768,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                730,
+                731
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -17.877503906
+              ],
+              "elevation_m": 13.93182,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                726,
+                727
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.152503906
+              ],
+              "elevation_m": 14.09595,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                722,
+                723
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.427503906
+              ],
+              "elevation_m": 14.26009,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                718,
+                719
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.702503906
+              ],
+              "elevation_m": 14.42422,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                714,
+                715
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -43.25,
+                -18.977503906
+              ],
+              "elevation_m": 14.58836,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                709,
+                710
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.977503906
+              ],
+              "elevation_m": 14.91663,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                791,
+                792
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.702503906
+              ],
+              "elevation_m": 15.08077,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                795,
+                796
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.427503906
+              ],
+              "elevation_m": 15.2449,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                799,
+                800
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -18.152503906
+              ],
+              "elevation_m": 15.40904,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                803,
+                804
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.877503906
+              ],
+              "elevation_m": 15.57318,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                807,
+                808
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.602503906
+              ],
+              "elevation_m": 15.73731,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                811,
+                812
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.327503906
+              ],
+              "elevation_m": 15.90145,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                815,
+                816
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -17.052503906
+              ],
+              "elevation_m": 16.06558,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                819,
+                820
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.777503906
+              ],
+              "elevation_m": 16.22972,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                823,
+                824
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs 1 to 5",
+              "center_xy_m": [
+                -40.85,
+                -16.502503906
+              ],
+              "elevation_m": 16.39386,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                827,
+                828
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rear-positive-x",
+      "inspection_window_m": [
+        37,
+        46,
+        -22,
+        -13
+      ],
+      "floor_connections": [
+        {
+          "between_floors": [
+            1,
+            2
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.41
+          ],
+          "typical_step_rise_m": 0.1756,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 32.56,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -15.127496094000001
+              ],
+              "elevation_m": 1.17558,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -15.402496094
+              ],
+              "elevation_m": 1.35115,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                6,
+                7
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -15.677496093999999
+              ],
+              "elevation_m": 1.52673,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -15.952496094
+              ],
+              "elevation_m": 1.70231,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                14,
+                15
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -16.227496094
+              ],
+              "elevation_m": 1.87788,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                18,
+                19
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -16.502496094
+              ],
+              "elevation_m": 2.05346,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                22,
+                23
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -16.777496094
+              ],
+              "elevation_m": 2.22904,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                26,
+                27
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -17.052496094
+              ],
+              "elevation_m": 2.40461,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                30,
+                31
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -17.327496094
+              ],
+              "elevation_m": 2.58019,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                34,
+                35
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -17.602496094
+              ],
+              "elevation_m": 2.75577,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                38,
+                39
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -17.877496094
+              ],
+              "elevation_m": 2.93135,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                42,
+                43
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -18.152496094
+              ],
+              "elevation_m": 3.10692,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                46,
+                47
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -18.427496094
+              ],
+              "elevation_m": 3.2825,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                50,
+                51
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -18.702496094
+              ],
+              "elevation_m": 3.45808,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                54,
+                55
+              ]
+            },
+            {
+              "mesh_object": "Left back stairs 1 to L",
+              "center_xy_m": [
+                40.75,
+                -18.977496094
+              ],
+              "elevation_m": 3.63365,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                58,
+                59
+              ]
+            },
+            {
+              "mesh_object": "1st Floor",
+              "center_xy_m": [
+                42.0,
+                -20.319996093999997
+              ],
+              "elevation_m": 3.80323,
+              "mesh_width_m": 2.41,
+              "depth_m": 0.2,
+              "run_axis": 0,
+              "triangle_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -18.977496094
+              ],
+              "elevation_m": 3.98481,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                140,
+                141
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -18.702496094
+              ],
+              "elevation_m": 4.16038,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                136,
+                137
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -18.427496094
+              ],
+              "elevation_m": 4.33596,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                132,
+                133
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -18.152496094
+              ],
+              "elevation_m": 4.51154,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                128,
+                129
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -17.877496094
+              ],
+              "elevation_m": 4.68712,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                124,
+                125
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -17.602496094
+              ],
+              "elevation_m": 4.86269,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                120,
+                121
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -17.327496094
+              ],
+              "elevation_m": 5.03827,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                116,
+                117
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -17.052496094
+              ],
+              "elevation_m": 5.21385,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                112,
+                113
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.25,
+                -16.777496094
+              ],
+              "elevation_m": 5.38942,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                108,
+                109
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            2,
+            3
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.16,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.19,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.227496094
+              ],
+              "elevation_m": 5.725,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                518,
+                519
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.502496094
+              ],
+              "elevation_m": 5.885,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                514,
+                515
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.777496094
+              ],
+              "elevation_m": 6.045,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                510,
+                511
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.052496094
+              ],
+              "elevation_m": 6.205,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                506,
+                507
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.327496094
+              ],
+              "elevation_m": 6.365,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                502,
+                503
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.602496094
+              ],
+              "elevation_m": 6.525,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                498,
+                499
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.877496094
+              ],
+              "elevation_m": 6.685,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                494,
+                495
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.152496094
+              ],
+              "elevation_m": 6.845,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                490,
+                491
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.427496094
+              ],
+              "elevation_m": 7.005,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                486,
+                487
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.702496094
+              ],
+              "elevation_m": 7.165,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                482,
+                483
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.977496094
+              ],
+              "elevation_m": 7.325,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                477,
+                478
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.977496094
+              ],
+              "elevation_m": 7.645,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                387,
+                388
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.702496094
+              ],
+              "elevation_m": 7.805,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                391,
+                392
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.427496094
+              ],
+              "elevation_m": 7.965,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                395,
+                396
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.152496094
+              ],
+              "elevation_m": 8.125,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                399,
+                400
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.877496094
+              ],
+              "elevation_m": 8.285,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                403,
+                404
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.602496094
+              ],
+              "elevation_m": 8.445,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                407,
+                408
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.327496094
+              ],
+              "elevation_m": 8.605,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                411,
+                412
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.052496094
+              ],
+              "elevation_m": 8.765,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                415,
+                416
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.777496094
+              ],
+              "elevation_m": 8.925,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                419,
+                420
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.502496094
+              ],
+              "elevation_m": 9.085,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                423,
+                424
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.227496094
+              ],
+              "elevation_m": 9.245,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                428,
+                429
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            3,
+            4
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1476,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 28.22,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -15.952496094
+              ],
+              "elevation_m": 9.55258,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                352,
+                353
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.227496094
+              ],
+              "elevation_m": 9.70017,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                348,
+                349
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.502496094
+              ],
+              "elevation_m": 9.84775,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                344,
+                345
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.777496094
+              ],
+              "elevation_m": 9.99533,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                340,
+                341
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.052496094
+              ],
+              "elevation_m": 10.14292,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                336,
+                337
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.327496094
+              ],
+              "elevation_m": 10.2905,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                332,
+                333
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.602496094
+              ],
+              "elevation_m": 10.43808,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                328,
+                329
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.877496094
+              ],
+              "elevation_m": 10.58566,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                324,
+                325
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.152496094
+              ],
+              "elevation_m": 10.73325,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                320,
+                321
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.427496094
+              ],
+              "elevation_m": 10.88083,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                316,
+                317
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.702496094
+              ],
+              "elevation_m": 11.02841,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                311,
+                312
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.702496094
+              ],
+              "elevation_m": 11.32358,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                695,
+                696
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.427496094
+              ],
+              "elevation_m": 11.47116,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                699,
+                700
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.152496094
+              ],
+              "elevation_m": 11.61875,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                703,
+                704
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.877496094
+              ],
+              "elevation_m": 11.76633,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                707,
+                708
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.602496094
+              ],
+              "elevation_m": 11.91391,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                711,
+                712
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.327496094
+              ],
+              "elevation_m": 12.06149,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                715,
+                716
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.052496094
+              ],
+              "elevation_m": 12.20908,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                719,
+                720
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.777496094
+              ],
+              "elevation_m": 12.35666,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                723,
+                724
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.502496094
+              ],
+              "elevation_m": 12.50424,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                727,
+                728
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.227496094
+              ],
+              "elevation_m": 12.65183,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                731,
+                732
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -15.952496094
+              ],
+              "elevation_m": 12.79941,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                736,
+                737
+              ]
+            }
+          ]
+        },
+        {
+          "between_floors": [
+            4,
+            5
+          ],
+          "status": "candidate_pending_landing_and_clearance",
+          "mesh_tread_width_range_m": [
+            2.3,
+            2.5
+          ],
+          "typical_step_rise_m": 0.1641,
+          "typical_step_run_m": 0.275,
+          "typical_pitch_deg": 30.83,
+          "tread_candidates": [
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.502496094
+              ],
+              "elevation_m": 13.11114,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                656,
+                657
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -16.777496094
+              ],
+              "elevation_m": 13.27527,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                652,
+                653
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.052496094
+              ],
+              "elevation_m": 13.43941,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                648,
+                649
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.327496094
+              ],
+              "elevation_m": 13.60354,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                644,
+                645
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.602496094
+              ],
+              "elevation_m": 13.76768,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                640,
+                641
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -17.877496094
+              ],
+              "elevation_m": 13.93182,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                636,
+                637
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.152496094
+              ],
+              "elevation_m": 14.09595,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                632,
+                633
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.427496094
+              ],
+              "elevation_m": 14.26009,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                628,
+                629
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.702496094
+              ],
+              "elevation_m": 14.42422,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                624,
+                625
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                40.75,
+                -18.977496094
+              ],
+              "elevation_m": 14.58836,
+              "mesh_width_m": 2.3,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                619,
+                620
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.977496094
+              ],
+              "elevation_m": 14.91663,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.702496094
+              ],
+              "elevation_m": 15.08077,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                6,
+                7
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.427496094
+              ],
+              "elevation_m": 15.2449,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -18.152496094
+              ],
+              "elevation_m": 15.40904,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                14,
+                15
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.877496094
+              ],
+              "elevation_m": 15.57318,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                18,
+                19
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.602496094
+              ],
+              "elevation_m": 15.73731,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                22,
+                23
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.327496094
+              ],
+              "elevation_m": 15.90145,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                26,
+                27
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -17.052496094
+              ],
+              "elevation_m": 16.06558,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                30,
+                31
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.777496094
+              ],
+              "elevation_m": 16.22972,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                34,
+                35
+              ]
+            },
+            {
+              "mesh_object": "Left Back stairs L1 to 5",
+              "center_xy_m": [
+                43.15,
+                -16.502496094
+              ],
+              "elevation_m": 16.39386,
+              "mesh_width_m": 2.5,
+              "depth_m": 0.275,
+              "run_axis": 1,
+              "triangle_indices": [
+                38,
+                39
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

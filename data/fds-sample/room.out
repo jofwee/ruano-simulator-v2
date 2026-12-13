@@ -1,0 +1,822 @@
+
+ Fire Dynamics Simulator
+
+ Current Date     : December  2, 2026  13:14:40
+ Revision         : FDS-6.11.2-0-g8e4c2c4-release
+ Revision Date    : Sat Nov 14 05:25:02 2026 -0500
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
+ Compilation Date : Sat-11/14/2026-11:04-AM
+
+ Number of MPI Processes:  1
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : Placeholder room fire for the Egress adapter test
+ Job ID string    : room
+
+
+ Grid Dimensions, Mesh     1
+
+   Cells in the X Direction            40
+   Cells in the Y Direction            40
+   Cells in the Z Direction            20
+   Number of Grid Cells             32000
+
+
+ Physical Dimensions, Mesh     1
+
+   Length (m)                      10.000
+   Width  (m)                      10.000
+   Height (m)                       5.000
+
+ Miscellaneous Parameters
+
+   Total Number of Grid Cells       32000
+   Maximum Cell Aspect Ratio        1.000
+   Initial Time Step (s)            0.179
+   CFL Velocity Norm                    2
+   Simulation Start Time (s)          0.0
+   Simulation End Time (s)           30.0
+   Background Pressure (Pa)     101325.00
+   Ambient Temperature (C)          20.00
+
+   3D Cartesian
+   VLES Calculation
+   Eddy Viscosity Model:  Deardorff (C_DEARDORFF = 0.10)
+   Surface INERT Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Surface BURNER Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Turbulent Prandtl Number:         0.50
+   Turbulent Schmidt Number:         0.50
+
+
+ Pressure solver information
+
+   Solver:                            FFT
+   Velocity tolerance (m/s):    1.250E-01
+   Press eqn res tol (1/s^2):   3.200E+02
+   Max pressure iterations:            10
+
+
+ Background Stratification
+
+      Z (m)     P_0 (Pa)    TMP_0 (C)
+   ------------------------------------
+        4.88    101267.86     20.00
+        4.62    101270.79     20.00
+        4.38    101273.72     20.00
+        4.12    101276.65     20.00
+        3.88    101279.58     20.00
+        3.62    101282.51     20.00
+        3.38    101285.44     20.00
+        3.12    101288.37     20.00
+        2.88    101291.29     20.00
+        2.62    101294.22     20.00
+        2.38    101297.15     20.00
+        2.12    101300.08     20.00
+        1.88    101303.01     20.00
+        1.62    101305.94     20.00
+        1.38    101308.87     20.00
+        1.12    101311.80     20.00
+        0.88    101314.73     20.00
+        0.62    101317.66     20.00
+        0.38    101320.59     20.00
+        0.12    101323.52     20.00
+
+
+ Mass Fraction Transformation Matrix to Convert Species Mixtures (Columns) to Primitive Species (Rows)
+
+                         AIR       PROPANE   PRODUCTS
+   NITROGEN              0.762470  0.000000  0.716055
+   OXYGEN                0.230997  0.000000  0.000000
+   CARBON DIOXIDE        0.000591  0.000000  0.176449
+   WATER VAPOR           0.005941  0.000000  0.105061
+   CARBON MONOXIDE       0.000000  0.000000  0.001217
+   SOOT                  0.000000  0.000000  0.001217
+   HYDROGEN              0.000000  0.000000  0.000000
+   HYDROGEN CYANIDE      0.000000  0.000000  0.000000
+   PROPANE               0.000000  1.000000  0.000000
+
+
+ Primitive Species Information
+
+   NITROGEN
+   Gas Species
+   Molecular Weight (g/mol)                28.01340
+   Ambient Density (kg/m^3)                1.165
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   OXYGEN
+   Gas Species
+   Molecular Weight (g/mol)                31.99880
+   Ambient Density (kg/m^3)                1.330
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   CARBON DIOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                44.00950
+   Ambient Density (kg/m^3)                1.830
+           Enthalpy of Formation (J/kg) -8.941E+06
+
+   WATER VAPOR
+   Gas Species
+   Molecular Weight (g/mol)                18.01528
+   Ambient Density (kg/m^3)                0.749
+           Enthalpy of Formation (J/kg) -1.342E+07
+
+   CARBON MONOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                28.01010
+   Ambient Density (kg/m^3)                1.164
+           Enthalpy of Formation (J/kg) -3.946E+06
+
+   SOOT
+   Gas Species
+   Molecular Weight (g/mol)                12.01070
+   Ambient Density (kg/m^3)                0.499
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN
+   Gas Species
+   Molecular Weight (g/mol)                 2.01588
+   Ambient Density (kg/m^3)                0.084
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN CYANIDE
+   Gas Species
+   Molecular Weight (g/mol)                27.02534
+   Ambient Density (kg/m^3)                1.123
+           Enthalpy of Formation (J/kg)  4.924E+06
+
+   PROPANE
+   Gas Species
+   Molecular Weight (g/mol)                44.09562
+   Ambient Density (kg/m^3)                1.833
+           Enthalpy of Formation (J/kg) -2.374E+06
+
+
+ Tracked (Lumped) Species Information
+
+   AIR
+   Molecular Weight (g/mol)            28.75198
+   Ambient Density (kg/m^3)            1.195
+   Initial Mass Fraction               1.000
+   Enthalpy of Formation (J/kg)     -8.504E+04
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.624699E-01      7.825727E-01
+   OXYGEN                         2.309974E-01      2.075588E-01
+   CARBON DIOXIDE                 5.914650E-04      3.864118E-04
+   WATER VAPOR                    5.941209E-03      9.482037E-03
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  1.796E-05
+                                  500 K:  2.612E-05
+                                 1000 K:  4.125E-05
+                                 1500 K:  5.371E-05
+                                 2000 K:  6.476E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  2.556E-02
+                                  500 K:  3.814E-02
+                                 1000 K:  6.686E-02
+                                 1500 K:  9.249E-02
+                                 2000 K:  1.153E-01
+        Enthalpy (J/kg) Ambient,  293 K: -9.012E+04
+                                  500 K:  1.222E+05
+                                 1000 K:  6.721E+05
+                                 1500 K:  1.270E+06
+                                 2000 K:  1.896E+06
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.016E+03
+                                  500 K:  1.042E+03
+                                 1000 K:  1.156E+03
+                                 1500 K:  1.229E+03
+                                 2000 K:  1.270E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  1.991E-05
+                                  500 K:  4.961E-05
+                                 1000 K:  1.580E-04
+                                 1500 K:  3.095E-04
+                                 2000 K:  4.984E-04
+     Gibbs Energy Amb. (kJ/mol),  293 K: -5.873E+01
+                                  500 K: -1.007E+02
+                                 1000 K: -2.117E+02
+                                 1500 K: -3.312E+02
+                                 2000 K: -4.568E+02
+
+   PROPANE
+   Molecular Weight (g/mol)            44.09562
+   Ambient Density (kg/m^3)            1.833
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -2.374E+06
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   PROPANE                        1.000000E+00      1.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  8.079E-06
+                                  500 K:  1.310E-05
+                                 1000 K:  2.234E-05
+                                 1500 K:  2.955E-05
+                                 2000 K:  3.574E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  1.821E-02
+                                  500 K:  4.581E-02
+                                 1000 K:  1.212E-01
+                                 1500 K:  1.890E-01
+                                 2000 K:  2.465E-01
+        Enthalpy (J/kg) Ambient,  293 K: -2.382E+06
+                                  500 K: -1.946E+06
+                                 1000 K: -2.769E+05
+                                 1500 K:  1.900E+06
+                                 2000 K:  4.336E+06
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.646E+03
+                                  500 K:  2.553E+03
+                                 1000 K:  3.960E+03
+                                 1500 K:  4.669E+03
+                                 2000 K:  5.034E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  1.110E-05
+                                  500 K:  2.862E-05
+                                 1000 K:  9.316E-05
+                                 1500 K:  1.833E-04
+                                 2000 K:  2.954E-04
+     Gibbs Energy Amb. (kJ/mol),  293 K: -1.839E+02
+                                  500 K: -2.447E+02
+                                 1000 K: -4.295E+02
+                                 1500 K: -6.584E+02
+                                 2000 K: -9.217E+02
+
+   PRODUCTS
+   Molecular Weight (g/mol)            28.13168
+   Ambient Density (kg/m^3)            1.169
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -2.993E+06
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.160547E-01      7.190782E-01
+   CARBON DIOXIDE                 1.764491E-01      1.127895E-01
+   WATER VAPOR                    1.050612E-01      1.640579E-01
+   CARBON MONOXIDE                1.217496E-03      1.222781E-03
+   SOOT                           1.217496E-03      2.851641E-03
+   HYDROGEN CYANIDE               0.000000E+00      0.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  1.612E-05
+                                  500 K:  2.388E-05
+                                 1000 K:  3.893E-05
+                                 1500 K:  5.143E-05
+                                 2000 K:  6.244E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  2.341E-02
+                                  500 K:  3.618E-02
+                                 1000 K:  6.712E-02
+                                 1500 K:  9.631E-02
+                                 2000 K:  1.225E-01
+        Enthalpy (J/kg) Ambient,  293 K: -2.998E+06
+                                  500 K: -2.768E+06
+                                 1000 K: -2.157E+06
+                                 1500 K: -1.479E+06
+                                 2000 K: -7.593E+05
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.090E+03
+                                  500 K:  1.143E+03
+                                 1000 K:  1.298E+03
+                                 1500 K:  1.405E+03
+                                 2000 K:  1.467E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  1.953E-05
+                                  500 K:  4.958E-05
+                                 1000 K:  1.601E-04
+                                 1500 K:  3.149E-04
+                                 2000 K:  5.080E-04
+     Gibbs Energy Amb. (kJ/mol),  293 K: -1.521E+02
+                                  500 K: -1.943E+02
+                                 1000 K: -3.066E+02
+                                 1500 K: -4.286E+02
+                                 2000 K: -5.574E+02
+
+
+ Gas Phase Reaction Information
+
+   Solver Details:  
+
+      ODE Solver:  EXPLICIT EULER
+
+      Fuel                                           Heat of Combustion (kJ/kg)
+      PROPANE                                                        45477.3069
+      EPUMO2:                                                        12761.4963
+
+      Primitive Species Stoich. Coeff.
+      Species ID                                                          Molar
+      OXYGEN                                                          -4.910830
+      CARBON DIOXIDE                                                   2.895087
+      WATER VAPOR                                                      4.000000
+      CARBON MONOXIDE                                                  0.031486
+      SOOT                                                             0.073427
+      PROPANE                                                         -1.000000
+
+      Tracked (Lumped) Species Stoich. Coeff.
+      Species ID                                             Molar         Mass
+      AIR                                               -23.659944   -15.427163
+      PROPANE                                            -1.000000    -1.000000
+      PRODUCTS                                           25.749114    16.427163
+
+      Reaction Kinetics
+
+      Fast chemistry
+
+      Extinction Model:  EXTINCTION 1
+      Auto-Ignition Temperature (C):            -273.1
+      Critical Flame Temperature (C):           1447.0
+
+      Prescribed Radiative Fraction:             0.290
+
+
+ Material Information
+
+
+ Surface Conditions
+
+   0 INERT (DEFAULT)
+
+   1 BURNER
+     HRR Per Unit Area (kW/m2)       1000.0
+     PROPANE Mass Flux (kg/s/m2)   2.199E-02
+
+   2 OPEN
+     Passive Vent to Atmosphere
+
+   3 MIRROR
+     Symmetry Plane
+
+   4 INTERPOLATED
+
+   5 PERIODIC
+
+   6 HVAC
+
+   7 MASSLESS TRACER
+
+   8 DROPLET
+
+   9 MASSLESS TARGET
+
+  10 PERIODIC FLOW ONLY
+
+
+ Lagrangian Particle Classes
+
+
+ Cut-off Density and Temperature
+
+    Minimum Temperature:  -259.1 C
+    Maximum Temperature:  2726.8 C
+    Minimum Density:  1.000E-02 kg/m3
+    Maximum Density:  1.000E+02 kg/m3
+
+
+ Slice File Information, Mesh     1
+
+   1 Nodes:   0  40   0  40   8   8, Quantity: TEMPERATURE
+   2 Nodes:   0  40   0  40   8   8, Quantity: SOOT VISIBILITY
+   3 Nodes:   0  40   0  40   8   8, Quantity: CARBON MONOXIDE VOLUME FRACTION
+   4 Nodes:   0  40   0  40   8   8, Quantity: INTEGRATED INTENSITY
+
+
+ Radiation Model Information
+
+   Number of control angles  104
+   Time step increment         3
+   Angle increment             5
+   Theta band N_phi   Solid angle
+     1:        4     0.120
+     2:       12     0.114
+     3:       16     0.127
+     4:       20     0.120
+     5:       20     0.120
+     6:       16     0.127
+     7:       12     0.114
+     8:        4     0.120
+   Using gray gas absorption.
+   Mean beam length  1.000E-01 m
+ 
+ 
+
+ Run Time Diagnostics
+
+       Time Step        1   December  2, 2026  13:14:40
+       Step Size:  0.179E+00 s, Total Time:    0.17851 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.18E-02 on Mesh 1 at (19,18,1)
+       Maximum Pressure Error:  0.17E-05 on Mesh 1 at (20,20,1)
+       Maximum CFL Number    :  0.18E-01 on Mesh 1 at (29,10,18)
+       Maximum VN Number     :  0.18E-01 on Mesh 1 at (33,20,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.18E-01 at (29,10,18)
+       Max divergence:  0.18E-05 at (36,2,2)
+       Min divergence: -0.21E-02 at (19,19,2)
+       Max VN number :  0.18E-01 at (33,20,20)
+ 
+       Time Step        2   December  2, 2026  13:14:41
+       Step Size:  0.179E+00 s, Total Time:    0.35702 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.93E-01 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.63E-01 on Mesh 1 at (22,19,2)
+       Maximum CFL Number    :  0.18E-01 on Mesh 1 at (29,10,18)
+       Maximum VN Number     :  0.18E-01 on Mesh 1 at (33,20,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.18E-01 at (29,10,18)
+       Max divergence:  0.16E+01 at (21,19,2)
+       Min divergence: -0.21E-05 at (10,23,19)
+       Max VN number :  0.18E-01 at (33,20,20)
+ 
+       Time Step        3   December  2, 2026  13:14:41
+       Step Size:  0.179E+00 s, Total Time:    0.53553 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.10E+00 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.36E+02 on Mesh 1 at (19,19,2)
+       Maximum CFL Number    :  0.46E+00 on Mesh 1 at (19,19,2)
+       Maximum VN Number     :  0.78E-01 on Mesh 1 at (20,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.46E+00 at (19,19,2)
+       Max divergence:  0.46E+00 at (20,20,2)
+       Min divergence: -0.19E-05 at (16,35,19)
+       Max VN number :  0.78E-01 at (20,20,2)
+ 
+       Time Step        4   December  2, 2026  13:14:41
+       Step Size:  0.179E+00 s, Total Time:    0.71404 s
+       Pressure Iterations: 3
+       Maximum Velocity Error:  0.89E-01 on Mesh 1 at (22,20,1)
+       Maximum Pressure Error:  0.15E+03 on Mesh 1 at (19,19,2)
+       Maximum CFL Number    :  0.23E+00 on Mesh 1 at (19,19,2)
+       Maximum VN Number     :  0.16E+00 on Mesh 1 at (20,19,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.23E+00 at (19,19,2)
+       Max divergence:  0.16E+02 at (21,20,2)
+       Min divergence: -0.19E-05 at (16,35,19)
+       Max VN number :  0.16E+00 at (20,19,2)
+ 
+       Time Step        5   December  2, 2026  13:14:41
+       Step Size:  0.406E-02 s, Total Time:    0.71810 s
+       Pressure Iterations: 3
+       Maximum Velocity Error:  0.10E+00 on Mesh 1 at (21,18,1)
+       Maximum Pressure Error:  0.22E+03 on Mesh 1 at (20,20,2)
+       Maximum CFL Number    :  0.99E-01 on Mesh 1 at (21,20,2)
+       Maximum VN Number     :  0.11E-01 on Mesh 1 at (21,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.99E-01 at (21,20,2)
+       Max divergence:  0.20E+02 at (21,20,2)
+       Min divergence: -0.38E-05 at (18,18,4)
+       Max VN number :  0.11E-01 at (21,20,2)
+       No. of CLIP DT restrictions:  1
+ 
+       Time Step        6   December  2, 2026  13:14:42
+       Step Size:  0.447E-02 s, Total Time:    0.72257 s
+       Pressure Iterations: 3
+       Maximum Velocity Error:  0.11E+00 on Mesh 1 at (21,18,1)
+       Maximum Pressure Error:  0.28E+03 on Mesh 1 at (20,20,2)
+       Maximum CFL Number    :  0.14E+00 on Mesh 1 at (21,20,2)
+       Maximum VN Number     :  0.16E-01 on Mesh 1 at (21,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.14E+00 at (21,20,2)
+       Max divergence:  0.21E+02 at (21,20,2)
+       Min divergence: -0.15E-05 at (39,2,19)
+       Max VN number :  0.16E-01 at (21,20,2)
+ 
+       Time Step        7   December  2, 2026  13:14:42
+       Step Size:  0.491E-02 s, Total Time:    0.72749 s
+       Pressure Iterations: 3
+       Maximum Velocity Error:  0.61E-01 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.17E+03 on Mesh 1 at (20,20,2)
+       Maximum CFL Number    :  0.16E+00 on Mesh 1 at (21,20,2)
+       Maximum VN Number     :  0.18E-01 on Mesh 1 at (21,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.16E+00 at (21,20,2)
+       Max divergence:  0.18E+02 at (21,20,2)
+       Min divergence: -0.15E-05 at (39,2,19)
+       Max VN number :  0.18E-01 at (21,20,2)
+ 
+       Time Step        8   December  2, 2026  13:14:42
+       Step Size:  0.541E-02 s, Total Time:    0.73289 s
+       Pressure Iterations: 2
+       Maximum Velocity Error:  0.67E-01 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.22E+03 on Mesh 1 at (20,20,2)
+       Maximum CFL Number    :  0.15E+00 on Mesh 1 at (21,20,2)
+       Maximum VN Number     :  0.17E-01 on Mesh 1 at (21,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.15E+00 at (21,20,2)
+       Max divergence:  0.12E+02 at (21,20,2)
+       Min divergence: -0.15E-05 at (39,2,19)
+       Max VN number :  0.17E-01 at (21,20,2)
+ 
+       Time Step        9   December  2, 2026  13:14:42
+       Step Size:  0.595E-02 s, Total Time:    0.73884 s
+       Pressure Iterations: 2
+       Maximum Velocity Error:  0.61E-01 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.20E+03 on Mesh 1 at (20,20,2)
+       Maximum CFL Number    :  0.11E+00 on Mesh 1 at (21,20,2)
+       Maximum VN Number     :  0.12E-01 on Mesh 1 at (21,20,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.11E+00 at (21,20,2)
+       Max divergence:  0.99E+01 at (20,21,2)
+       Min divergence: -0.86E-01 at (20,20,4)
+       Max VN number :  0.12E-01 at (21,20,2)
+ 
+       Time Step       10   December  2, 2026  13:14:43
+       Step Size:  0.654E-02 s, Total Time:    0.74538 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.69E-01 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.85E+02 on Mesh 1 at (19,22,2)
+       Maximum CFL Number    :  0.10E+00 on Mesh 1 at (21,21,2)
+       Maximum VN Number     :  0.11E-01 on Mesh 1 at (20,21,2)
+       ---------------------------------------------------------------
+       Max CFL number:  0.10E+00 at (21,21,2)
+       Max divergence:  0.76E+01 at (20,21,2)
+       Min divergence: -0.10E+00 at (21,20,4)
+       Max VN number :  0.11E-01 at (20,21,2)
+ 
+       Time Step       20   December  2, 2026  13:14:45
+       Step Size:  0.170E-01 s, Total Time:    0.86004 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.34E-01 on Mesh 1 at (21,18,1)
+       Maximum Pressure Error:  0.54E+02 on Mesh 1 at (22,19,2)
+       Maximum CFL Number    :  0.72E-01 on Mesh 1 at (21,21,3)
+       Maximum VN Number     :  0.13E-01 on Mesh 1 at (19,19,3)
+       ---------------------------------------------------------------
+       Max CFL number:  0.72E-01 at (21,21,3)
+       Max divergence:  0.14E+01 at (19,21,3)
+       Min divergence: -0.11E+00 at (20,21,2)
+       Max VN number :  0.13E-01 at (19,19,3)
+ 
+       Time Step       30   December  2, 2026  13:14:47
+       Step Size:  0.440E-01 s, Total Time:    1.15743 s
+       Pressure Iterations: 2
+       Maximum Velocity Error:  0.12E+00 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.78E+02 on Mesh 1 at (21,21,2)
+       Maximum CFL Number    :  0.63E+00 on Mesh 1 at (20,20,2)
+       Maximum VN Number     :  0.79E-01 on Mesh 1 at (19,19,3)
+       ---------------------------------------------------------------
+       Max CFL number:  0.63E+00 at (20,20,2)
+       Max divergence:  0.22E+01 at (22,22,2)
+       Min divergence: -0.12E+00 at (21,21,5)
+       Max VN number :  0.79E-01 at (19,19,3)
+ 
+       Time Step       40   December  2, 2026  13:14:50
+       Step Size:  0.365E-01 s, Total Time:    1.64717 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.50E-01 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.57E+02 on Mesh 1 at (21,20,2)
+       Maximum CFL Number    :  0.88E+00 on Mesh 1 at (21,20,5)
+       Maximum VN Number     :  0.15E+00 on Mesh 1 at (21,20,5)
+       ---------------------------------------------------------------
+       Max CFL number:  0.88E+00 at (21,20,5)
+       Max divergence:  0.33E+01 at (20,19,2)
+       Min divergence: -0.79E+00 at (21,20,7)
+       Max VN number :  0.15E+00 at (21,20,5)
+ 
+       Time Step       50   December  2, 2026  13:14:52
+       Step Size:  0.275E-01 s, Total Time:    1.97418 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.11E-01 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.54E+02 on Mesh 1 at (20,20,12)
+       Maximum CFL Number    :  0.88E+00 on Mesh 1 at (20,21,11)
+       Maximum VN Number     :  0.19E+00 on Mesh 1 at (21,21,11)
+       ---------------------------------------------------------------
+       Max CFL number:  0.88E+00 at (20,21,11)
+       Max divergence:  0.33E+01 at (22,22,2)
+       Min divergence: -0.49E+00 at (20,20,12)
+       Max VN number :  0.19E+00 at (21,21,11)
+ 
+       Time Step       60   December  2, 2026  13:14:55
+       Step Size:  0.243E-01 s, Total Time:    2.23637 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.88E-03 on Mesh 1 at (22,22,1)
+       Maximum Pressure Error:  0.12E+03 on Mesh 1 at (21,20,16)
+       Maximum CFL Number    :  0.91E+00 on Mesh 1 at (21,20,12)
+       Maximum VN Number     :  0.24E+00 on Mesh 1 at (20,20,15)
+       ---------------------------------------------------------------
+       Max CFL number:  0.91E+00 at (21,20,12)
+       Max divergence:  0.35E+01 at (21,19,2)
+       Min divergence: -0.16E+01 at (20,20,16)
+       Max VN number :  0.24E+00 at (20,20,15)
+ 
+       Time Step       70   December  2, 2026  13:14:57
+       Step Size:  0.215E-01 s, Total Time:    2.46276 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.13E-02 on Mesh 1 at (21,21,1)
+       Maximum Pressure Error:  0.14E+03 on Mesh 1 at (20,21,20)
+       Maximum CFL Number    :  0.93E+00 on Mesh 1 at (20,20,15)
+       Maximum VN Number     :  0.22E+00 on Mesh 1 at (21,20,19)
+       ---------------------------------------------------------------
+       Max CFL number:  0.93E+00 at (20,20,15)
+       Max divergence:  0.36E+01 at (21,19,2)
+       Min divergence: -0.11E+01 at (20,20,9)
+       Max VN number :  0.22E+00 at (21,20,19)
+ 
+       Time Step       80   December  2, 2026  13:14:59
+       Step Size:  0.190E-01 s, Total Time:    2.67318 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.29E-02 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.46E+02 on Mesh 1 at (20,20,14)
+       Maximum CFL Number    :  0.91E+00 on Mesh 1 at (20,21,16)
+       Maximum VN Number     :  0.54E+00 on Mesh 1 at (18,22,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.91E+00 at (20,21,16)
+       Max divergence:  0.37E+01 at (22,20,2)
+       Min divergence: -0.12E+01 at (20,21,11)
+       Max VN number :  0.54E+00 at (18,22,20)
+ 
+       Time Step       90   December  2, 2026  13:15:02
+       Step Size:  0.190E-01 s, Total Time:    2.86357 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.39E-02 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.48E+02 on Mesh 1 at (20,21,16)
+       Maximum CFL Number    :  0.87E+00 on Mesh 1 at (20,21,15)
+       Maximum VN Number     :  0.41E+00 on Mesh 1 at (17,17,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.87E+00 at (20,21,15)
+       Max divergence:  0.37E+01 at (21,22,2)
+       Min divergence: -0.12E+01 at (20,21,11)
+       Max VN number :  0.41E+00 at (17,17,20)
+ 
+       Time Step      100   December  2, 2026  13:15:04
+       Step Size:  0.209E-01 s, Total Time:    3.05586 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.39E-02 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.29E+02 on Mesh 1 at (20,21,20)
+       Maximum CFL Number    :  0.84E+00 on Mesh 1 at (20,21,13)
+       Maximum VN Number     :  0.58E+00 on Mesh 1 at (25,25,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.84E+00 at (20,21,13)
+       Max divergence:  0.38E+01 at (22,21,2)
+       Min divergence: -0.11E+01 at (20,21,11)
+       Max VN number :  0.58E+00 at (25,25,20)
+ 
+       Time Step      200   December  2, 2026  13:15:27
+       Step Size:  0.230E-01 s, Total Time:    5.27787 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.22E-02 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.52E+02 on Mesh 1 at (19,20,14)
+       Maximum CFL Number    :  0.87E+00 on Mesh 1 at (21,21,11)
+       Maximum VN Number     :  0.46E+00 on Mesh 1 at (28,21,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.87E+00 at (21,21,11)
+       Max divergence:  0.36E+01 at (22,19,2)
+       Min divergence: -0.14E+01 at (21,21,10)
+       Max VN number :  0.46E+00 at (28,21,20)
+ 
+       Time Step      300   December  2, 2026  13:15:50
+       Step Size:  0.192E-01 s, Total Time:    7.48620 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.37E-02 on Mesh 1 at (22,20,1)
+       Maximum Pressure Error:  0.65E+02 on Mesh 1 at (19,21,8)
+       Maximum CFL Number    :  0.92E+00 on Mesh 1 at (20,19,16)
+       Maximum VN Number     :  0.30E+00 on Mesh 1 at (20,19,15)
+       ---------------------------------------------------------------
+       Max CFL number:  0.92E+00 at (20,19,16)
+       Max divergence:  0.38E+01 at (21,19,2)
+       Min divergence: -0.15E+01 at (20,20,10)
+       Max VN number :  0.30E+00 at (20,19,15)
+ 
+       Time Step      400   December  2, 2026  13:16:13
+       Step Size:  0.225E-01 s, Total Time:    9.59455 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.38E-02 on Mesh 1 at (21,21,1)
+       Maximum Pressure Error:  0.59E+02 on Mesh 1 at (20,21,13)
+       Maximum CFL Number    :  0.95E+00 on Mesh 1 at (22,22,17)
+       Maximum VN Number     :  0.43E+00 on Mesh 1 at (20,23,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.95E+00 at (22,22,17)
+       Max divergence:  0.39E+01 at (21,19,2)
+       Min divergence: -0.16E+01 at (21,21,8)
+       Max VN number :  0.43E+00 at (20,23,20)
+ 
+       Time Step      500   December  2, 2026  13:16:36
+       Step Size:  0.212E-01 s, Total Time:   11.71394 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.50E-02 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.42E+02 on Mesh 1 at (20,21,10)
+       Maximum CFL Number    :  0.82E+00 on Mesh 1 at (22,21,18)
+       Maximum VN Number     :  0.26E+00 on Mesh 1 at (6,40,13)
+       ---------------------------------------------------------------
+       Max CFL number:  0.82E+00 at (22,21,18)
+       Max divergence:  0.38E+01 at (20,22,2)
+       Min divergence: -0.17E+01 at (20,20,9)
+       Max VN number :  0.26E+00 at (6,40,13)
+ 
+       Time Step      600   December  2, 2026  13:16:59
+       Step Size:  0.217E-01 s, Total Time:   13.86362 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.87E-02 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.14E+03 on Mesh 1 at (21,21,9)
+       Maximum CFL Number    :  0.95E+00 on Mesh 1 at (21,21,14)
+       Maximum VN Number     :  0.34E+00 on Mesh 1 at (16,18,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.95E+00 at (21,21,14)
+       Max divergence:  0.39E+01 at (22,20,2)
+       Min divergence: -0.16E+01 at (21,20,11)
+       Max VN number :  0.34E+00 at (16,18,20)
+ 
+       Time Step      700   December  2, 2026  13:17:22
+       Step Size:  0.182E-01 s, Total Time:   15.91468 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.26E-02 on Mesh 1 at (20,20,1)
+       Maximum Pressure Error:  0.47E+02 on Mesh 1 at (20,20,18)
+       Maximum CFL Number    :  0.85E+00 on Mesh 1 at (20,20,17)
+       Maximum VN Number     :  0.28E+00 on Mesh 1 at (20,2,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.85E+00 at (20,20,17)
+       Max divergence:  0.38E+01 at (21,22,2)
+       Min divergence: -0.20E+01 at (21,20,10)
+       Max VN number :  0.28E+00 at (20,2,20)
+ 
+       Time Step      800   December  2, 2026  13:17:44
+       Step Size:  0.182E-01 s, Total Time:   17.94856 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.57E-02 on Mesh 1 at (21,21,1)
+       Maximum Pressure Error:  0.94E+02 on Mesh 1 at (21,19,16)
+       Maximum CFL Number    :  0.89E+00 on Mesh 1 at (21,19,15)
+       Maximum VN Number     :  0.26E+00 on Mesh 1 at (21,19,15)
+       ---------------------------------------------------------------
+       Max CFL number:  0.89E+00 at (21,19,15)
+       Max divergence:  0.39E+01 at (19,20,2)
+       Min divergence: -0.16E+01 at (20,21,10)
+       Max VN number :  0.26E+00 at (21,19,15)
+ 
+       Time Step      900   December  2, 2026  13:18:06
+       Step Size:  0.207E-01 s, Total Time:   19.97024 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.49E-02 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.60E+02 on Mesh 1 at (19,20,10)
+       Maximum CFL Number    :  0.88E+00 on Mesh 1 at (20,20,16)
+       Maximum VN Number     :  0.42E+00 on Mesh 1 at (19,24,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.88E+00 at (20,20,16)
+       Max divergence:  0.38E+01 at (19,21,2)
+       Min divergence: -0.16E+01 at (20,21,10)
+       Max VN number :  0.42E+00 at (19,24,20)
+ 
+       Time Step     1000   December  2, 2026  13:18:28
+       Step Size:  0.198E-01 s, Total Time:   22.17968 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.46E-02 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.39E+02 on Mesh 1 at (20,22,18)
+       Maximum CFL Number    :  0.88E+00 on Mesh 1 at (20,22,16)
+       Maximum VN Number     :  0.27E+00 on Mesh 1 at (15,20,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.88E+00 at (20,22,16)
+       Max divergence:  0.39E+01 at (19,21,2)
+       Min divergence: -0.18E+01 at (20,21,10)
+       Max VN number :  0.27E+00 at (15,20,20)
+ 
+       Time Step     1100   December  2, 2026  13:18:50
+       Step Size:  0.190E-01 s, Total Time:   24.33708 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.61E-02 on Mesh 1 at (21,21,1)
+       Maximum Pressure Error:  0.50E+02 on Mesh 1 at (21,21,14)
+       Maximum CFL Number    :  0.85E+00 on Mesh 1 at (21,21,17)
+       Maximum VN Number     :  0.27E+00 on Mesh 1 at (18,18,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.85E+00 at (21,21,17)
+       Max divergence:  0.42E+01 at (22,21,2)
+       Min divergence: -0.18E+01 at (20,21,10)
+       Max VN number :  0.27E+00 at (18,18,20)
+ 
+       Time Step     1200   December  2, 2026  13:19:13
+       Step Size:  0.208E-01 s, Total Time:   26.60676 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.23E-02 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.62E+02 on Mesh 1 at (21,19,14)
+       Maximum CFL Number    :  0.84E+00 on Mesh 1 at (21,20,15)
+       Maximum VN Number     :  0.33E+00 on Mesh 1 at (12,20,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.84E+00 at (21,20,15)
+       Max divergence:  0.38E+01 at (22,21,2)
+       Min divergence: -0.16E+01 at (21,21,8)
+       Max VN number :  0.33E+00 at (12,20,20)
+ 
+       Time Step     1300   December  2, 2026  13:19:35
+       Step Size:  0.205E-01 s, Total Time:   28.75742 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.44E-02 on Mesh 1 at (20,21,1)
+       Maximum Pressure Error:  0.60E+02 on Mesh 1 at (21,20,14)
+       Maximum CFL Number    :  0.89E+00 on Mesh 1 at (21,20,14)
+       Maximum VN Number     :  0.41E+00 on Mesh 1 at (23,24,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.89E+00 at (21,20,14)
+       Max divergence:  0.41E+01 at (21,22,2)
+       Min divergence: -0.15E+01 at (21,20,14)
+       Max VN number :  0.41E+00 at (23,24,20)
+ 
+       Time Step     1359   December  2, 2026  13:19:47
+       Step Size:  0.123E-01 s, Total Time:   30.00000 s
+       Pressure Iterations: 1
+       Maximum Velocity Error:  0.71E-02 on Mesh 1 at (21,20,1)
+       Maximum Pressure Error:  0.87E+02 on Mesh 1 at (20,21,11)
+       Maximum CFL Number    :  0.56E+00 on Mesh 1 at (19,21,15)
+       Maximum VN Number     :  0.19E+00 on Mesh 1 at (11,22,20)
+       ---------------------------------------------------------------
+       Max CFL number:  0.56E+00 at (19,21,15)
+       Max divergence:  0.39E+01 at (21,19,2)
+       Min divergence: -0.19E+01 at (20,21,10)
+       Max VN number :  0.19E+00 at (11,22,20)
+ 
+
+
+ Time Stepping Wall Clock Time (s):      307.360
+ Total Elapsed Wall Clock Time (s):      313.508
+
+STOP: FDS completed successfully (CHID: room)

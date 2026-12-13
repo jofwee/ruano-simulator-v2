@@ -1,0 +1,685 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "landings": [
+    {
+      "staircase": "front-negative-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.484090819999998,
+        "traced_distance_m": 2.052272461000001,
+        "source_surfaces": [
+          {
+            "object": "2nd Floor",
+            "bounds_xy_m": [
+              -42.0,
+              13.477723633,
+              -39.6,
+              15.529996094
+            ],
+            "area_m2": 4.925454
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "front-positive-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.484090819999998,
+        "traced_distance_m": 2.052272461000001,
+        "source_surfaces": [
+          {
+            "object": "2nd Floor",
+            "bounds_xy_m": [
+              39.6,
+              13.477731445,
+              42.0,
+              15.530003906
+            ],
+            "area_m2": 4.925454
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "front-negative-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.9216000980000003,
+        "traced_distance_m": 0.5700078120000001,
+        "source_surfaces": [
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              -44.4,
+              16.739996094,
+              -39.6,
+              21.524996094
+            ],
+            "area_m2": 22.968
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "front-positive-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.9216000979999994,
+        "traced_distance_m": 0.5699921880000005,
+        "source_surfaces": [
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              39.6,
+              16.740003906,
+              44.4,
+              20.475003906
+            ],
+            "area_m2": 17.928
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "middle-negative-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.4580769039999995,
+        "traced_distance_m": 1.5499989904999998,
+        "source_surfaces": [
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              -7.400000488,
+              1.47499939,
+              -2.600000244,
+              3.524999756
+            ],
+            "area_m2": 9.84
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.6
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "middle-negative-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.485000000000001,
+        "traced_distance_m": 0.6499994995000002,
+        "source_surfaces": [
+          {
+            "object": "2nd Floor",
+            "bounds_xy_m": [
+              -7.400000488,
+              1.47499939,
+              -2.600000244,
+              3.525
+            ],
+            "area_m2": 9.840001
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 2.0
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "middle-positive-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.458076904,
+        "traced_distance_m": 1.3000009814999998,
+        "source_surfaces": [
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              2.599999756,
+              1.475000244,
+              7.4,
+              3.525000732
+            ],
+            "area_m2": 9.84
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "middle-positive-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.485,
+        "traced_distance_m": 1.0250014674999997,
+        "source_surfaces": [
+          {
+            "object": "2nd Floor",
+            "bounds_xy_m": [
+              2.599999756,
+              1.475000244,
+              7.4,
+              3.525000977
+            ],
+            "area_m2": 9.840001
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        }
+      ]
+    },
+    {
+      "staircase": "rear-middle",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.7692304689999996,
+        "traced_distance_m": 1.34000098775,
+        "source_surfaces": [
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              -0.104999634,
+              -7.525,
+              1.79500061,
+              -4.225
+            ],
+            "area_m2": 6.27
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.0
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-middle",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.485,
+        "traced_distance_m": 1.8400009657499996,
+        "source_surfaces": [
+          {
+            "object": "2nd Floor",
+            "bounds_xy_m": [
+              -0.104999634,
+              -7.525,
+              1.79500061,
+              -4.225
+            ],
+            "area_m2": 6.27
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.2
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-middle",
+      "between_floors": [
+        3,
+        4
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 11.318579102,
+        "traced_distance_m": 0.47500000200000003,
+        "source_surfaces": [
+          {
+            "object": "3rd floor",
+            "bounds_xy_m": [
+              1.775000366,
+              -5.775,
+              2.050000488,
+              -4.225
+            ],
+            "area_m2": 0.42625
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.2
+        },
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 1.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-middle",
+      "between_floors": [
+        4,
+        5
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 14.916633789,
+        "traced_distance_m": 0.47500000200000003,
+        "source_surfaces": [
+          {
+            "object": "4th floor",
+            "bounds_xy_m": [
+              1.795000366,
+              -5.775,
+              2.070000488,
+              -4.225
+            ],
+            "area_m2": 0.42625
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 1.2
+        },
+        {
+          "floor": 5,
+          "largest_sampled_body_centre_span_m": 1.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-negative-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.809230713,
+        "traced_distance_m": 0.719992187999992,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs 1 to 5",
+            "bounds_xy_m": [
+              -44.4,
+              -21.525003906,
+              -39.6,
+              -19.115003906
+            ],
+            "area_m2": 11.568
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-negative-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.484999999999999,
+        "traced_distance_m": 0.719992187999992,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs 1 to 5",
+            "bounds_xy_m": [
+              -44.4,
+              -21.525003906,
+              -39.6,
+              -19.115003906
+            ],
+            "area_m2": 11.568
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-negative-x",
+      "between_floors": [
+        3,
+        4
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 11.175996093999998,
+        "traced_distance_m": 0.8199921880000005,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs 1 to 5",
+            "bounds_xy_m": [
+              -44.4,
+              -21.525003906,
+              -39.6,
+              -18.840003906
+            ],
+            "area_m2": 12.888
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-negative-x",
+      "between_floors": [
+        4,
+        5
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 14.752496094000001,
+        "traced_distance_m": 0.6199921879999906,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs 1 to 5",
+            "bounds_xy_m": [
+              -44.4,
+              -21.525003906,
+              -39.6,
+              -19.115003906
+            ],
+            "area_m2": 11.568
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 5,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-positive-x",
+      "between_floors": [
+        1,
+        2
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 3.8092307130000003,
+        "traced_distance_m": 1.820007811999993,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs L1 to 5",
+            "bounds_xy_m": [
+              42.1,
+              -21.524996094,
+              44.4,
+              -19.114996094
+            ],
+            "area_m2": 5.543
+          },
+          {
+            "object": "1st Floor",
+            "bounds_xy_m": [
+              41.9,
+              -21.524996094,
+              42.1,
+              -19.114996094
+            ],
+            "area_m2": 0.482
+          },
+          {
+            "object": "Left back stairs 1 to L",
+            "bounds_xy_m": [
+              39.6,
+              -21.524996094,
+              41.9,
+              -19.114996094
+            ],
+            "area_m2": 5.543
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 1,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": null
+        }
+      ]
+    },
+    {
+      "staircase": "rear-positive-x",
+      "between_floors": [
+        2,
+        3
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 7.484999999999999,
+        "traced_distance_m": 0.7200078119999915,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs L1 to 5",
+            "bounds_xy_m": [
+              39.6,
+              -21.524996094,
+              44.4,
+              -19.114996094
+            ],
+            "area_m2": 11.568
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 2,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-positive-x",
+      "between_floors": [
+        3,
+        4
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 11.175996093999998,
+        "traced_distance_m": 0.8200078120000001,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs L1 to 5",
+            "bounds_xy_m": [
+              39.6,
+              -21.524996094,
+              44.4,
+              -18.839996094
+            ],
+            "area_m2": 12.888
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 3,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    },
+    {
+      "staircase": "rear-positive-x",
+      "between_floors": [
+        4,
+        5
+      ],
+      "longest_internal_flat_band": {
+        "elevation_m": 14.752496094000001,
+        "traced_distance_m": 0.6200078119999901,
+        "source_surfaces": [
+          {
+            "object": "Left Back stairs L1 to 5",
+            "bounds_xy_m": [
+              39.6,
+              -21.524996094,
+              44.4,
+              -19.114996094
+            ],
+            "area_m2": 11.568
+          }
+        ]
+      },
+      "end_landing_samples": [
+        {
+          "floor": 4,
+          "largest_sampled_body_centre_span_m": 1.8
+        },
+        {
+          "floor": 5,
+          "largest_sampled_body_centre_span_m": 2.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2366 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "route_audit_sha256": "78b10bf5a75a109fb9d7195337187ccdb840cf7f9452e9fc27064f3eefe3acac",
+  "spaces": [
+    {
+      "space_id": "F1-S01",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -51.8,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S02",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -46.2,
+        -19.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S03",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -43.3,
+        -18.3
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S04",
+      "floor": 1,
+      "status": "circulation",
+      "seed_xy_m": [
+        2.9,
+        7.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S05",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S06",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -32.2,
+        -16.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S07",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -20.3,
+        -16.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S08",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -7.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S09",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        3.5,
+        -17.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S10",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        11.9,
+        -16.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S11",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        17.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S12",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        21.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S13",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        29.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S14",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S15",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        40.7,
+        -18.3
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S16",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        45.4,
+        -17.3
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S17",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        51.8,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S18",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -0.2,
+        -14.2
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S19",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -46.3,
+        -14.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S20",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        8.4,
+        -13.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S21",
+      "floor": 1,
+      "status": "normally_unoccupied",
+      "seed_xy_m": [
+        1.9,
+        -5.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S22",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -45.2,
+        -1.4
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S23",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        43.8,
+        -3.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S24",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.0,
+        -6.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S25",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        53.8,
+        -5.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S26",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        49.7,
+        7.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S27",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -3.8,
+        -1.3
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S28",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        3.8,
+        -1.3
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S29",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S30",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S31",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -5.0,
+        2.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S32",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        0.0,
+        4.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S33",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        5.7,
+        3.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S34",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -6.2,
+        5.5
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S35",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -52.1,
+        8.9
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S36",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S37",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S38",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S39",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S40",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S41",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S42",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S43",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S44",
+      "floor": 1,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        53.8,
+        16.0
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F1-S45",
+      "floor": 1,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -50.2,
+        16.2
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S46",
+      "floor": 1,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        -23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F1-S47",
+      "floor": 1,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F2-S01",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -54.0,
+        -20.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S02",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -49.7,
+        -16.3
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S03",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S04",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -33.5,
+        -19.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S05",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -25.3,
+        -16.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S06",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -17.5,
+        -16.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S07",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -2.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S08",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        13.5,
+        -19.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S09",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        25.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S10",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S11",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        47.6,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S12",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        53.2,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S13",
+      "floor": 2,
+      "status": "circulation",
+      "seed_xy_m": [
+        4.5,
+        -4.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S14",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -33.5,
+        -14.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S15",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        13.5,
+        -14.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S16",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -30.5,
+        -12.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S17",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.0,
+        -2.0
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S18",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.7,
+        -3.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S19",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        41.0,
+        -5.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S20",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.0,
+        6.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S21",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        42.4,
+        -2.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S22",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        0.0,
+        0.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S23",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S24",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S25",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.0,
+        7.2
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S26",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -53.5,
+        16.0
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S27",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -48.0,
+        16.0
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S28",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S29",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S30",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S31",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S32",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        0.0,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S33",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S34",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S35",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S36",
+      "floor": 2,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F2-S37",
+      "floor": 2,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        52.0,
+        20.3
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F2-S38",
+      "floor": 2,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        54.4,
+        20.3
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F2-S39",
+      "floor": 2,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        -23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F2-S40",
+      "floor": 2,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        0.0,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F2-S41",
+      "floor": 2,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F3-S01",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S02",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S03",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -25.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S04",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S05",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -2.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S06",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        9.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S07",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        20.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S08",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        30.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S09",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S10",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.1,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S11",
+      "floor": 3,
+      "status": "circulation",
+      "seed_xy_m": [
+        5.0,
+        -4.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S12",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.1,
+        -3.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S13",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.7,
+        -3.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S14",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        42.0,
+        -3.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S15",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.1,
+        -3.1
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S16",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        0.0,
+        0.5
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S17",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S18",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        42.0,
+        3.7
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S19",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.0,
+        5.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S20",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.1,
+        6.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S21",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S22",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S23",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S24",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S25",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -3.8,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S26",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        3.7,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S27",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        11.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S28",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        19.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S29",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        27.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S30",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        35.5,
+        15.4
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S31",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.0,
+        16.0
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S32",
+      "floor": 3,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.1,
+        16.9
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F3-S33",
+      "floor": 3,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        -42.0,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F3-S34",
+      "floor": 3,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        -23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F3-S35",
+      "floor": 3,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        0.0,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F3-S36",
+      "floor": 3,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        23.5,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F3-S37",
+      "floor": 3,
+      "status": "no_sampled_exit_route",
+      "seed_xy_m": [
+        42.0,
+        21.0
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F4-S01",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -53.7,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S02",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -48.2,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S03",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S04",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -29.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S05",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -19.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S06",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S07",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -2.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S08",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        7.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S09",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        15.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S10",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        23.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S11",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        31.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S12",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S13",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        48.2,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S14",
+      "floor": 4,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        53.8,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S15",
+      "floor": 4,
+      "status": "circulation",
+      "seed_xy_m": [
+        0.5,
+        -9.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F4-S16",
+      "floor": 4,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -5.9,
+        -5.9
+      ],
+      "exit_ids": []
+    },
+    {
+      "space_id": "F5-S01",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -50.1,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S02",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S03",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -29.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S04",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -19.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S05",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -11.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S06",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        -2.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S07",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        7.0,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S08",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        15.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S09",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        23.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S10",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        31.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S11",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        37.5,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S12",
+      "floor": 5,
+      "status": "eligible_development_start",
+      "seed_xy_m": [
+        50.1,
+        -16.6
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S13",
+      "floor": 5,
+      "status": "circulation",
+      "seed_xy_m": [
+        0.5,
+        -9.8
+      ],
+      "exit_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "space_id": "F5-S14",
+      "floor": 5,
+      "status": "excluded_by_user",
+      "seed_xy_m": [
+        -5.9,
+        -5.9
+      ],
+      "exit_ids": []
+    }
+  ]
+}

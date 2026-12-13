@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17181a">
+  <title>Egress</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23232427'/%3E%3Cpath d='M9 7h9v18H9z' fill='none' stroke='%23d9d9dc' stroke-width='2'/%3E%3Cpath d='M15 16h11m-4-4 4 4-4 4' fill='none' stroke='%23d9d9dc' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8"/>
+        <path d="M10 8h8v16h-8z"/><path d="M15 16h10m-3.5-3.5L25 16l-3.5 3.5"/>
+      </svg>
+      <div>
+        <h1>Egress</h1>
+        <p>Evacuation simulation · Ruaño Building · University of Santo Tomas</p>
+      </div>
+    </div>
+    <details class="exports">
+      <summary>Export</summary>
+      <div class="export-menu">
+        <a id="results-csv" download>Results (CSV)</a>
+        <a id="events-csv" download>Events (CSV)</a>
+      </div>
+    </details>
+  </header>
+  <main class="workspace">
+    <aside class="library">
+      <div class="section-title"><h2>Runs</h2><span id="run-count"></span></div>
+      <p id="notice" role="status"></p>
+      <ul id="run-list" aria-label="Saved runs"></ul>
+    </aside>
+    <section class="viewer" aria-label="Run viewer">
+      <header class="run-header">
+        <div><p class="eyebrow" id="run-status">Loading runs</p><h2 id="run-title">Replay</h2></div>
+        <div class="segmented" role="group" aria-label="View">
+          <button id="two-d" aria-pressed="true">2D</button><button id="three-d" aria-pressed="false">3D</button>
+        </div>
+      </header>
+      <div class="stage">
+        <div class="tools tools-left">
+          <div class="segmented" id="floors" role="group" aria-label="Floor shown"></div>
+        </div>
+        <div class="tools tools-right">
+          <div class="segmented" id="drag-tool" role="group" aria-label="Drag action" hidden>
+            <button id="tool-move" aria-pressed="true" title="Drag to move the view">Move</button>
+            <button id="tool-rotate" aria-pressed="false" title="Drag to rotate the view">Rotate</button>
+          </div>
+          <div class="segmented" role="group" aria-label="Zoom">
+            <button id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+            <button id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+            <button id="fit" type="button" title="Fit the building to the view (F)">Fit</button>
+          </div>
+          <button id="signs" type="button" aria-pressed="true" title="Show or hide the guidance arrows" hidden>Signs</button>
+          <button id="record" type="button" disabled>Record</button>
+        </div>
+        <canvas id="map" tabindex="0" aria-label="Building and evacuation replay" aria-describedby="view-hint"></canvas>
+        <div class="stage-footer">
+          <span class="legend crowd-key" id="map-key"></span>
+          <span id="view-hint"></span>
+        </div>
+      </div>
+      <div class="playback">
+        <button id="play" class="primary" disabled>Play</button>
+        <div class="scrubber"><label class="sr-only" for="timeline">Replay time</label>
+          <input id="timeline" type="range" min="0" max="0" value="0" step="0.05" disabled>
+          <div class="timing"><span id="time">0.00 s</span><span id="duration">—</span></div>
+        </div>
+        <label class="sr-only" for="speed">Playback speed</label>
+        <select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="20">20×</option></select>
+      </div>
+      <section class="readout" aria-label="Run information">
+        <div><span>Floor</span><strong id="current-floor">—</strong></div>
+        <div><span id="movement-label">Movement in view</span><strong id="movement">—</strong></div>
+        <div><span id="arrival-label">Evacuated</span><strong id="arrival">—</strong>
+          <div class="meter" aria-hidden="true"><i id="arrival-bar"></i></div></div>
+      </section>
+      <section class="insights" id="insights" aria-label="Evacuation progress" hidden>
+        <div class="card curve-card">
+          <div class="card-head"><span>People out over time</span><strong id="curve-now"></strong></div>
+          <canvas id="curve" aria-label="Evacuation curve: people out over time. Click to jump to a moment."></canvas>
+        </div>
+        <div class="card counts">
+          <div><div class="card-head"><span>Exits</span><small>out now / whole run</small></div><ul id="exit-counts"></ul></div>
+          <div><div class="card-head"><span>Stairs</span><small>started down now / whole run</small></div><ul id="stair-counts"></ul></div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

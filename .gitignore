@@ -1,0 +1,20 @@
+# rebuilt or reinstalled on each computer
+.venv/
+__pycache__/
+*.pyc
+.cache/
+
+# the FDS program (about 250 MB; GitHub refuses files over 100 MB). See SETUP_AND_RUN.md
+external/
+
+# run results and replays (large)
+runs/
+
+# real FDS fire output, when it exists (many GB)
+data/fds/
+
+# copies of the thesis manuscript, floor plans, research notes and v2.blend (carry by zip, not git)
+reference/
+
+# the replay files (large; make them with tools/publish_to_viewer.py)
+viewer/replays/

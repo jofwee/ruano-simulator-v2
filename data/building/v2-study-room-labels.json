@@ -1,0 +1,15 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "geometry": "v2.blend",
+  "label_sources": ["FP-Ruaño.pdf sheets 1–5", "AY2627-B6-Ch1-3-Manuscript.pdf viewer pages 53–58"],
+  "rooms": [
+    {"name":"EE Lab 14","space_id":"F2-S17","exit":1,"stairs":["front-negative-x","rear-negative-x"],"basis":"Floor-plan sheet 2 and manuscript figure put it across from Physics Lab 2 in the right wing."},
+    {"name":"Computer Lab B","space_id":"F3-S19","exit":1,"stairs":["front-negative-x","rear-negative-x"],"basis":"Floor-plan sheet 3 and manuscript figure place it between Computer Lab A and Room 300/CAD."},
+    {"name":"Machine Shop","space_id":"F1-S26","exit":5,"stairs":[],"basis":"Manuscript labels the left-wing shop. The old plan labels the shop/workshop and equipment area in this block."},
+    {"name":"Ground-floor electrical room","space_id":"F1-S21","exit":3,"stairs":[],"basis":"Floor-plan sheet 1 and manuscript figure place it at the rear side of the central core by the elevator.","occupancy_note":"Route probe only. The manuscript describes this room as normally unoccupied."},
+    {"name":"Room 307","space_id":"F3-S27","exit":4,"stairs":["middle-positive-x","rear-negative-x"],"basis":"The old plan also uses 307 for a rear audio-visual room. The manuscript figure identifies the front classroom."},
+    {"name":"Room 44","space_id":"F4-S09","exit":4,"stairs":["rear-positive-x","rear-negative-x"],"basis":"Floor-plan sheet 4 and manuscript figure place it between Rooms 43 and 45."},
+    {"name":"Room 59","space_id":"F5-S03","exit":1,"stairs":["rear-negative-x"],"basis":"Floor-plan sheet 5 and manuscript figure identify it in the rear wing."},
+    {"name":"Room 110","space_id":"F1-S43","exit":5,"stairs":[],"basis":"Floor-plan sheet 1 and manuscript figure label this front classroom next to the outer stair."}
+  ]
+}

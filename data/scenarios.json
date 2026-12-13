@@ -1,0 +1,11 @@
+{
+  "source": "plan.md section 7, manuscript pp. 53-58; rooms from data/building/v2-study-room-labels.json",
+  "status": "The ignition rooms are the team's. The FDS input and output for each fire are NOT written yet (plan.md section 8). Put each run's FDS output in data/fds/<fds_folder>/.",
+  "scenarios": [
+    {"id": 1, "name": "Electrical Engineering Laboratory 14, 2nd floor, right wing", "ignition_rooms": ["F2-S17"], "fds_folder": "scenario-1", "locked_exits": [], "notes": "Shares a common exit with EE Lab 8 and EE Lab 9"},
+    {"id": 2, "name": "Computer Laboratory B, 3rd floor, right wing", "ignition_rooms": ["F3-S19"], "fds_folder": "scenario-2", "locked_exits": [], "notes": "Main exit next to the front-right stairwell"},
+    {"id": 3, "name": "Machine Shop, 1st floor, left wing", "ignition_rooms": ["F1-S26"], "fds_folder": "scenario-3", "locked_exits": [], "notes": "Back exit normally padlocked. WHICH exit number is the padlocked back exit is not given yet; list it in locked_exits when it is."},
+    {"id": 4, "name": "Ground-floor electrical room + Room 307", "ignition_rooms": ["F1-S21", "F3-S27"], "fds_folder": "scenario-4", "locked_exits": [], "notes": "The electrical room is normally unoccupied"},
+    {"id": 5, "name": "Room 44 (4th floor) + Room 59 (5th floor)", "ignition_rooms": ["F4-S09", "F5-S03"], "fds_folder": "scenario-5", "locked_exits": [], "notes": "Room 59 cuts off the right-wing stair for part of the 5th floor"}
+  ]
+}

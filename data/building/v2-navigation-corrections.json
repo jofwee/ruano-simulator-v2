@@ -1,0 +1,13 @@
+{
+  "source_sha256": "18ad3c9e986ce8a6bcd3e4bebb20679474ade0e30112098b6863e3130bb05e51",
+  "thresholds": [
+    {
+      "id": "f3-s01-door-threshold",
+      "floor": 3,
+      "mesh_object": "3rd floor",
+      "bounds_xy_m": [-45.9438, -11.727, -45.0688, -11.523],
+      "elevation_m": 9.405,
+      "provenance": "User identified the doorway and authorized a simulation floor patch. The Blender opening is 0.875 m wide and the slab gap spans Y=-11.725 to -11.525 m. The patch overlaps the slab by 2 mm at each end."
+    }
+  ]
+}
